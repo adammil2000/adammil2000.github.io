@@ -82,21 +82,8 @@ a:focus-visible { outline: 2px solid var(--mint); outline-offset: 5px; }
 
 .hero-cloud {
   position: absolute;
-  left: clamp(0px, (100% - 80rem) * .3, 4.5rem);
-  bottom: calc(var(--waterline) - max(8px, 1.75vw));
-  width: max(135%, 39rem);
-  aspect-ratio: 320 / 125;
-  background: url("outrun-cloud.png") center / 100% 100% no-repeat;
-  image-rendering: pixelated;
-}
-
-.hero-cloud-small {
-  position: absolute;
-  right: 0;
-  top: clamp(.45rem, 1.25vw, 1.25rem);
-  width: clamp(1.5rem, 8vw, 8.5rem);
-  aspect-ratio: 94 / 74;
-  background: url("outrun-cloud-small.png") center / 100% 100% no-repeat;
+  inset: 0 0 var(--waterline);
+  background: url("outrun-cloud-bank.png") center bottom / 100% 100% no-repeat;
   image-rendering: pixelated;
 }
 
@@ -104,7 +91,7 @@ a:focus-visible { outline: 2px solid var(--mint); outline-offset: 5px; }
   position: absolute;
   inset: auto 0 0;
   height: var(--waterline);
-  background: #63e6de url("outrun-water.png") left top / clamp(16rem, 42vw, 28rem) 100% repeat-x;
+  background: #63e6de url("outrun-water.png") left top / auto 100% repeat-x;
   image-rendering: pixelated;
 }
 
@@ -124,9 +111,26 @@ a:focus-visible { outline: 2px solid var(--mint); outline-offset: 5px; }
   background: linear-gradient(#00a400 0 44%, #008400 44% 73%, #006310 73% 82%, #8473d6 82%);
 }
 
+.hero-windsurfer {
+  position: absolute;
+  right: 32%;
+  bottom: calc(var(--waterline) * .5);
+  height: clamp(1.6rem, 3.35vw, 3.25rem);
+  aspect-ratio: 18 / 29;
+  background: url("outrun-windsurfer.png") center / 100% 100% no-repeat;
+  image-rendering: pixelated;
+}
+
+.hero-windsurfer--red {
+  right: calc(32% + clamp(1.45rem, 3.6vw, 3.75rem));
+  bottom: calc(var(--waterline) * .3);
+  height: clamp(1.95rem, 4.15vw, 4rem);
+  background-image: url("outrun-windsurfer-red.png");
+}
+
 .hero-beach {
   position: absolute;
-  inset: auto 0 0 51%;
+  inset: auto 0 0 67%;
   height: var(--waterline);
   background: url("outrun-sand.png") center / 100% 100% no-repeat;
   image-rendering: pixelated;
@@ -196,19 +200,19 @@ a:focus-visible { outline: 2px solid var(--mint); outline-offset: 5px; }
 }
 .hero-palm--mid {
   --palm-depth: .34;
-  right: 11.5%;
+  right: 9%;
   height: clamp(2rem, 5.1vw, 4.95rem);
 }
 .hero-palm--slender {
   --palm-depth: .44;
-  right: 18%;
+  right: 14%;
   height: clamp(1.6rem, 4.1vw, 4rem);
 }
 .hero-palm--small {
   --palm-depth: .59;
   --palm-facing: -1;
   --trunk-x: 25%;
-  right: 24.5%;
+  right: 17%;
   height: clamp(1.25rem, 3.3vw, 3.13rem);
 }
 .hero-palm--distant {
@@ -217,7 +221,7 @@ a:focus-visible { outline: 2px solid var(--mint); outline-offset: 5px; }
   --palm-depth: .76;
   --trunk-x: 82%;
   --shadow-width: 86%;
-  right: 31%;
+  right: 21%;
   height: clamp(.95rem, 2.3vw, 2.3rem);
 }
 
@@ -231,9 +235,10 @@ h1 {
   margin: 0;
   position: relative;
   top: -12px;
+  inset-inline-start: 20px;
   color: var(--arcade-gold);
   font: 400 clamp(1.05rem, 3.6vw, 2.6rem)/1.1 var(--arcade);
-  -webkit-text-stroke: clamp(2.75px, .25vw, 3.5px) #000;
+  -webkit-text-stroke: clamp(5.75px, calc(.25vw + 3px), 6.5px) #000;
   paint-order: stroke fill;
   text-shadow: 1px 2px #000, 2px 3px #000, -1px -1px #000;
   text-transform: uppercase;
@@ -248,12 +253,13 @@ h1 {
 }
 
 .hero-title-r {
+  --r-outline: 2.5px;
   position: relative;
   color: transparent;
   -webkit-text-stroke: 0;
   text-shadow: none;
-  filter: drop-shadow(1px 0 #000) drop-shadow(-1px 0 #000)
-          drop-shadow(0 -1px #000) drop-shadow(0 2px #000);
+  filter: drop-shadow(var(--r-outline) 0 #000) drop-shadow(calc(-1 * var(--r-outline)) 0 #000)
+          drop-shadow(0 calc(-1 * var(--r-outline)) #000) drop-shadow(0 calc(var(--r-outline) + 1px) #000);
 }
 
 .hero-title-r::after {
@@ -298,7 +304,9 @@ h2 {
   margin-inline-start: calc(-1 * clamp(1.25rem, (100vw - 71rem) / 2 - 1.5rem, 5rem));
   color: #a8c7e8;
   font: 400 clamp(.87rem, 2.15vw, 1.5rem)/1.4 var(--arcade);
-  text-shadow: 2px 2px #040b17;
+  -webkit-text-stroke: .2em #000;
+  paint-order: stroke fill;
+  text-shadow: 2px 2px #000;
   text-transform: uppercase;
 }
 h2::before {
@@ -557,15 +565,23 @@ html:has(.pdf-viewer:modal) { overflow: hidden; }
   }
   .hero h1 {
     top: auto;
+    inset-inline-start: auto;
     font-size: clamp(1.2rem, 5.8vw, 1.75rem);
+    -webkit-text-stroke: 2.75px #000;
     text-shadow: none;
   }
   .hero-title-name { display: block; inset: auto; margin-bottom: .35rem; }
+  .hero-title-r { --r-outline: 1px; }
   .hero-title-description { font-size: clamp(.95rem, 4.15vw, 1.3rem); }
   .hero-title-description span { display: block; }
   .hero-landscape { --waterline: 19%; }
   section + section { margin-top: 2rem; }
-  h2 { margin-inline-start: 0; text-wrap: balance; }
+  h2 {
+    margin-inline-start: 0;
+    text-wrap: balance;
+    -webkit-text-stroke-width: .15em;
+    text-shadow: none;
+  }
   .catalog { margin-inline: .375rem; }
   .sample-details { box-shadow: 0 5px #040b17; }
   .open-sample, .tutorial-watch { box-shadow: inset 0 -3px #ad9c8c, 0 3px #000; }
@@ -575,7 +591,6 @@ html:has(.pdf-viewer:modal) { overflow: hidden; }
 @media (max-width: 24rem) {
   h2 { font-size: .76rem; }
   h2::before { flex-basis: .375rem; }
-  .hero-cloud-small { left: 0; right: auto; transform: scaleX(-1); }
 }
 @media print {
   :root, .hero, .sample-details { color-scheme: light; background: #fff; color: #111; }
@@ -584,7 +599,7 @@ html:has(.pdf-viewer:modal) { overflow: hidden; }
   .hero-inner { padding-block: 1rem; }
   .hero h1 { color: #111; -webkit-text-stroke: 0; text-shadow: none; }
   .hero-title-name { color: inherit; }
-  h2 { margin-inline-start: 0; color: #111; text-shadow: none; }
+  h2 { margin-inline-start: 0; color: #111; -webkit-text-stroke: 0; text-shadow: none; }
   .catalog h3 { color: #111; }
   .catalog .source { background: none; }
   .catalog { display: block; margin-inline-start: 0; }
