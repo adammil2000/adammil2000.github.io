@@ -321,6 +321,11 @@ h2::after {
   gap: 1rem clamp(1.25rem, 2.4vw, 2rem);
   margin-inline-start: clamp(.625rem, 1.65vw, 1.5rem);
 }
+.catalog:not(.tutorial-catalog) {
+  --card-background: linear-gradient(155deg, #1c4649, #122e34 62%);
+  --card-hover-background: linear-gradient(155deg, #225457, #173941 68%);
+  --card-border: #44757b;
+}
 @media (min-width: 46rem) {
   .catalog { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
@@ -340,25 +345,23 @@ h2::after {
 .sample-details {
   min-width: 0;
   padding: 1rem;
-  background: linear-gradient(155deg, #17395b, #10223a 62%);
-  border: 1px solid #2d6081;
+  background: var(--card-background, linear-gradient(155deg, #17395b, #10223a 62%));
+  border: 1px solid var(--card-border, #2d6081);
   border-top: 2px solid var(--section-accent);
   box-shadow: 5px 6px #040b17;
 }
 .catalog article:hover .sample-details, .catalog article:focus-within .sample-details {
-  background: linear-gradient(155deg, #1e4567, #142a43 68%);
+  background: var(--card-hover-background, linear-gradient(155deg, #1e4567, #142a43 68%));
   border-color: var(--arcade-gold);
 }
 .sample-details p, .sample-details ul {
-  font-family: "Source Sans 3", system-ui, sans-serif;
+  color: var(--body);
+  font: 400 1rem/1.38 "Source Sans 3", system-ui, sans-serif;
 }
-.sample-details p { margin: 0 0 .5rem; color: var(--body); font-size: 1.04rem; line-height: 1.38; }
+.sample-details p { margin: 0 0 .5rem; }
 .sample-details ul {
   margin: 0;
   padding-inline-start: 1.1rem;
-  color: var(--ink);
-  font-size: 1rem;
-  line-height: 1.35;
   list-style: square;
 }
 .sample-details li + li { margin-top: .25rem; }
@@ -460,6 +463,7 @@ html:has(.pdf-viewer:modal) { overflow: hidden; }
   display: grid;
   grid-template-rows: auto 1fr auto;
 }
+.tutorial-catalog .sample-details p { font-size: 1.04rem; }
 .tutorial-embed summary {
   display: grid;
   grid-template-areas: "preview";
