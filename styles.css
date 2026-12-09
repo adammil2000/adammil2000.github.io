@@ -409,6 +409,7 @@ h2::after {
   text-transform: uppercase;
   text-decoration: none;
 }
+.open-sample--button-only { position: relative; }
 .open-sample::before { content: ""; position: absolute; inset: 0; }
 .open-sample:focus-visible { outline: none; }
 .open-sample:focus-visible::before { outline: 2px solid var(--arcade-gold); outline-offset: 4px; }
