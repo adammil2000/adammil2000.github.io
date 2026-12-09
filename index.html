@@ -6,7 +6,7 @@
   <meta name="description" content="Adam D. Miller's technical writing portfolio covering cloud infrastructure, FinOps, disaster recovery, and developer guides.">
   <title>Adam Miller Technical Writing Portfolio</title>
   <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
-  <link rel="stylesheet" href="styles.css?v=2">
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
   <a class="skip-link" href="#work">Skip to writing samples</a>
@@ -32,7 +32,7 @@
 
   <main id="work" class="shell">
     <section id="developer" aria-labelledby="developer-heading">
-      <h2 id="developer-heading">Developer guides and talks</h2>
+      <h2 id="developer-heading">Developer tutorials and videos</h2>
       <div class="catalog">
         <article>
           <p class="source">Istio · Open-source tutorial</p>
@@ -114,32 +114,8 @@
             <iframe src="https://drive.google.com/file/d/1z_2ZUy67G6kUhDXlwf615rUy_SyZzXgP/preview" title="Launch and manage Amazon EMR clusters PDF" loading="lazy"></iframe>
           </dialog>
         </article>
-        <article>
-          <p class="source">Austin robotics club · Talk</p>
-          <div class="sample-details">
-            <h3 id="sample-kinect">Use the Kinect SDK for robot vision</h3>
-            <p>A robotics talk on how the original Kinect sensor measures distance and how robots can use depth data to detect obstacles.</p>
-            <ul>
-              <li>See how a projected infrared dot pattern yields a 3D depth map.</li>
-              <li>Initialize a connected sensor and enable its color, depth, and skeleton streams.</li>
-            </ul>
-          </div>
-          <button class="open-sample" type="button" command="show-modal" commandfor="pdf-kinect" id="read-kinect" aria-labelledby="read-kinect sample-kinect" aria-haspopup="dialog">Read the PDF</button>
-          <dialog class="pdf-viewer" id="pdf-kinect" aria-labelledby="pdf-kinect-title" closedby="any">
-            <header class="pdf-viewer-bar">
-              <h4 id="pdf-kinect-title">Use the Kinect SDK for robot vision</h4>
-              <a href="https://drive.google.com/file/d/1wtNoRyg19yWuxDM4rpJvdd4VFDOpr_T8/view" target="_blank" rel="noopener">Open in Drive</a>
-              <button type="button" command="close" commandfor="pdf-kinect" autofocus>Close</button>
-            </header>
-            <iframe src="https://drive.google.com/file/d/1wtNoRyg19yWuxDM4rpJvdd4VFDOpr_T8/preview" title="Use the Kinect SDK for robot vision PDF" loading="lazy"></iframe>
-          </dialog>
-        </article>
       </div>
-    </section>
-
-    <section id="tutorials" aria-labelledby="tutorials-heading">
-      <h2 id="tutorials-heading">Video Tutorials</h2>
-      <div class="catalog tutorial-catalog">
+      <div id="tutorials" class="catalog tutorial-catalog">
         <article>
           <p class="source">AWS · Video tutorial</p>
           <div class="sample-details">
