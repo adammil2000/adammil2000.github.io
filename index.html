@@ -35,24 +35,27 @@
       <h2 id="developer-heading">Developer guides and talks</h2>
       <div class="catalog">
         <article>
-          <p class="source">Istio · Open-source concepts</p>
+          <p class="source">Istio · Open-source tutorial</p>
           <div class="sample-details">
-            <h3 id="sample-istio">Istio traffic management</h3>
-            <p>Use YAML examples to understand how Istio decides where a request goes and how it handles failures on the way there.</p>
+            <h3 id="sample-istio-microservices">Learn Microservices using Kubernetes and Istio</h3>
+            <p>Take the Bookinfo sample from a local microservice to a running service mesh.</p>
             <ul>
-              <li>Use virtual services and destination rules to split traffic across versions for a canary rollout.</li>
-              <li>See how gateways, retries, circuit breakers, and fault injection fit into the mesh.</li>
+              <li>Containerize a service with Docker and deploy the application to Kubernetes.</li>
+              <li>Add Istio, deploy a new service version, configure an ingress gateway, and inspect logs.</li>
             </ul>
           </div>
-          <button class="open-sample" type="button" command="show-modal" commandfor="pdf-istio" id="read-istio" aria-labelledby="read-istio sample-istio" aria-haspopup="dialog">Read the PDF</button>
-          <dialog class="pdf-viewer" id="pdf-istio" aria-labelledby="pdf-istio-title" closedby="any">
-            <header class="pdf-viewer-bar">
-              <h4 id="pdf-istio-title">Istio traffic management</h4>
-              <a href="https://drive.google.com/file/d/1aY3eASMNjf6UGLn-ptLKPFgxBNtj08fK/view" target="_blank" rel="noopener">Open in Drive</a>
-              <button type="button" command="close" commandfor="pdf-istio" autofocus>Close</button>
-            </header>
-            <iframe src="https://drive.google.com/file/d/1aY3eASMNjf6UGLn-ptLKPFgxBNtj08fK/preview" title="Istio traffic management PDF" loading="lazy"></iframe>
-          </dialog>
+          <a class="open-sample" href="https://istio.io/v1.5/docs/examples/microservices-istio/" id="read-istio-microservices" aria-labelledby="read-istio-microservices sample-istio-microservices">Read the tutorial</a>
+        </article>
+        <article>
+          <p class="source">Istio · Open-source guides</p>
+          <div class="sample-details">
+            <h3>Install and upgrade Istio</h3>
+            <p>Two guides for setting up and maintaining an Istio control plane.</p>
+            <ul>
+              <li><a href="https://istio.io/v1.3/docs/setup/install/operator/">Operator Install</a> covers installing Istio with the operator and verifying the deployment.</li>
+              <li><a href="https://istio.io/v1.4/docs/setup/upgrade/istioctl-upgrade/">Upgrade Istio using <code>istioctl</code></a> covers prerequisites and steps for upgrading or downgrading a mesh.</li>
+            </ul>
+          </div>
         </article>
         <article>
           <p class="source">Google Cloud · Quickstart</p>
