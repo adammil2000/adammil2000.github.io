@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A study battlecard for LiveKit's documentation, with a developer journey, entry points, comparisons, and interview prompts.">
+  <title>LiveKit documentation battlecard</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+  <link rel="stylesheet" href="../battlecard.css">
+</head>
+<body>
+<main class="battlecard" aria-labelledby="docs-title">
+  <header>
+    <h1 id="docs-title">LiveKit documentation battlecard</h1>
+    <p><strong>Opening pitch.</strong> LiveKit’s docs take developers from a first voice agent or WebRTC room through integration, deployment, and debugging. Lead with the reader’s first task and show where the docs take them next. <a class="text-small lk-source" href="https://docs.livekit.io/">Documentation home</a></p>
+  </header>
+
+  <section aria-labelledby="docs-journey-title">
+    <h2 id="docs-journey-title">From first conversation to production</h2>
+    <figure>
+      <div class="lk-flow">
+        <div class="lk-node">
+          <h3>Start</h3>
+          <p>Build an agent and talk to it in the Agent Console.</p>
+          <p class="text-small lk-source"><a href="https://docs.livekit.io/agents/start/voice-ai/">Voice AI quickstart</a></p>
+        </div>
+        <span class="lk-connector" aria-hidden="true">→</span>
+        <div class="lk-node">
+          <h3>Integrate</h3>
+          <p>Connect a web frontend to the agent. Set up a token endpoint for production.</p>
+          <p class="text-small lk-source"><a href="https://docs.livekit.io/frontends/start/react-quickstart/">React voice AI quickstart</a> · <a href="https://docs.livekit.io/frontends/build/authentication/">Authentication</a></p>
+        </div>
+        <span class="lk-connector" aria-hidden="true">→</span>
+        <div class="lk-node">
+          <h3>Operate</h3>
+          <p>Deploy to LiveKit Cloud and inspect sessions, traces, and errors.</p>
+          <p class="text-small lk-source"><a href="https://docs.livekit.io/deploy/agents/quickstart/">Deploy an agent</a> · <a href="https://docs.livekit.io/testing/observability/">Observability</a></p>
+        </div>
+      </div>
+      <figcaption>
+        <p>For in-app calls or other live media, start with rooms, participants, and tracks, then choose your SDK. <a class="text-small lk-source" href="https://docs.livekit.io/intro/basics/rooms-participants-tracks/">Core concepts</a> · <a class="text-small lk-source" href="https://docs.livekit.io/transport/sdk-platforms/">SDK quickstarts</a></p>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section aria-labelledby="docs-map-title">
+    <h2 id="docs-map-title">Where to send each reader</h2>
+    <dl>
+      <div class="lk-match">
+        <dt>Agent developer</dt>
+        <dd>Add speech models, tools, and turn-taking. Use recipes to find examples of specific workflows. <a class="text-small lk-source" href="https://docs.livekit.io/agents/">Build Agents</a> · <a class="text-small lk-source" href="https://docs.livekit.io/reference/recipes/">Recipes</a></dd>
+      </div>
+      <div class="lk-match">
+        <dt>App or device developer</dt>
+        <dd>Build an agent interface, embed live media in an app, or connect a robot for streaming and teleoperation. <a class="text-small lk-source" href="https://docs.livekit.io/frontends/">Agent Frontends</a> · <a class="text-small lk-source" href="https://docs.livekit.io/transport/">WebRTC Transport</a> · <a class="text-small lk-source" href="https://docs.livekit.io/robotics/">Robotics</a></dd>
+      </div>
+      <div class="lk-match">
+        <dt>Telephony or platform engineer</dt>
+        <dd>Connect phone calls over SIP, choose a deployment model, or diagnose a session. The self-hosting docs cover the media server and supporting services. <a class="text-small lk-source" href="https://docs.livekit.io/telephony/">Telephony</a> · <a class="text-small lk-source" href="https://docs.livekit.io/deploy/">Manage &amp; Deploy</a> · <a class="text-small lk-source" href="https://docs.livekit.io/transport/self-hosting/">Self-hosting</a> · <a class="text-small lk-source" href="https://docs.livekit.io/testing/">Test &amp; Evaluate</a></dd>
+      </div>
+      <div class="lk-match">
+        <dt>Developer looking up a detail</dt>
+        <dd>Find SDK APIs, REST endpoints, or CLI commands. Coding agents can query the docs through LiveKit’s documentation MCP server. <a class="text-small lk-source" href="https://docs.livekit.io/reference/">Reference hub</a> · <a class="text-small lk-source" href="https://docs.livekit.io/reference/developer-tools/docs-mcp/">Docs MCP server</a></dd>
+      </div>
+    </dl>
+  </section>
+
+  <section aria-labelledby="docs-compare-title">
+    <h2 id="docs-compare-title">Compare the documentation paths</h2>
+    <dl>
+      <div class="lk-match">
+        <dt>Pipecat</dt>
+        <dd><strong>Build a voice pipeline.</strong> Compare how each quickstart explains model services and transport, then follow the next steps for adding a tool and debugging a conversation. <a class="text-small lk-source" href="https://docs.pipecat.ai/">Pipecat docs</a></dd>
+      </div>
+      <div class="lk-match">
+        <dt>Daily</dt>
+        <dd><strong>Embed a video call.</strong> Daily’s landing page gives separate paths to its prebuilt UI, custom client SDKs, and REST API. Compare how quickly a React developer reaches the right starter and finds token guidance. <a class="text-small lk-source" href="https://docs.daily.co/">Daily docs</a></dd>
+      </div>
+      <div class="lk-match">
+        <dt>Twilio ConversationRelay</dt>
+        <dd><strong>Add an agent to a phone call.</strong> Compare how Twilio explains the path from a call to the app’s WebSocket with how LiveKit explains the path from a SIP trunk to a room and an agent. <a class="text-small lk-source" href="https://www.twilio.com/docs/voice/conversationrelay">Twilio docs</a> · <a class="text-small lk-source" href="https://docs.livekit.io/telephony/">LiveKit Telephony</a></dd>
+      </div>
+    </dl>
+  </section>
+
+  <section aria-labelledby="docs-practice-title">
+    <h2 id="docs-practice-title">Practice the questions</h2>
+    <div>
+      <details>
+        <summary>“Where do I start for a React video call?”</summary>
+        <p>“The React quickstarts under Agent Frontends and WebRTC Transport both teach voice AI. For a video call between people, start with the room connection guide and use the LiveKit Meet example to see how the React components fit together.” <a class="text-small lk-source" href="https://docs.livekit.io/transport/sdk-platforms/react/">Transport React quickstart</a> · <a class="text-small lk-source" href="https://docs.livekit.io/intro/basics/connect/">Connect to a room</a> · <a class="text-small lk-source" href="https://github.com/livekit-examples/meet">LiveKit Meet</a></p>
+      </details>
+      <details>
+        <summary>“What would you improve first?”</summary>
+        <p>“I’d test the handoff from the React voice AI quickstart to production authentication. The quickstart points readers from a development token server to a dedicated token endpoint. I’d see whether first-time developers can tell what to replace and verify that only authorized users can join.” <a class="text-small lk-source" href="https://docs.livekit.io/frontends/start/react-quickstart/#token-server">Quickstart token guidance</a> · <a class="text-small lk-source" href="https://docs.livekit.io/frontends/build/authentication/">Authentication guide</a></p>
+      </details>
+      <details>
+        <summary>“How would you tell if the docs helped?”</summary>
+        <p>“Give developers a task and observe where they start, where they backtrack, and whether they finish. For an agent builder, ask them to hold a first conversation, connect a frontend, and find a session trace. Record time to each milestone and where they needed help.”</p>
+      </details>
+    </div>
+  </section>
+
+  <section aria-labelledby="docs-related-title">
+    <h2 id="docs-related-title">Companion battlecards</h2>
+    <p><a class="lk-source" href="../livekit/">LiveKit voice AI</a> · <a class="lk-source" href="../livekitsdk/">LiveKit SDK</a></p>
+  </section>
+</main>
+</body>
+</html>
