@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Study LiveKit's voice AI platform, buyer fit, competitors, and common sales objections.">
+  <title>LiveKit sales battlecard</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --foreground: light-dark(#172230, #eaf0f7);
+      --background: light-dark(#f9fbfe, #161b23);
+      --muted-foreground: light-dark(#495b70, #b1c1d3);
+      --border: light-dark(#c8d5e3, #3d4d60);
+      --flow-fill: light-dark(#e5effa, #23364b);
+      --flow-link: light-dark(#245782, #a5cff0);
+    }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--foreground);
+      font: 1rem/1.55 system-ui, sans-serif;
+    }
+    #livekit-sales-battlecard {
+      --unit: 1rem;
+      max-width: 62rem;
+      margin-inline: auto;
+      padding: clamp(1rem, 3vw, 2rem);
+    }
+    #livekit-sales-battlecard :is(h1, h2, h3, p, figure, ul, dl, dd) { margin: 0; }
+    #livekit-sales-battlecard > * + :is(section, .lk-pair) { margin-top: calc(var(--unit) * 1.45); }
+    #livekit-sales-battlecard h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.1; }
+    #livekit-sales-battlecard h2 { font-size: 1.25rem; line-height: 1.25; }
+    #livekit-sales-battlecard h3 { font-size: 1.04rem; }
+    #livekit-sales-battlecard h1 + p { margin-top: calc(var(--unit) * .5); }
+    #livekit-sales-battlecard h2 + :is(p, ul, dl, div, figure) { margin-top: calc(var(--unit) * .5); }
+    #livekit-sales-battlecard p + p { margin-top: calc(var(--unit) * .45); }
+    #livekit-sales-battlecard :is(h3, dt, strong, summary) { font-weight: 600; }
+    #livekit-sales-battlecard .text-small { font-size: .875rem; }
+    #livekit-sales-battlecard .lk-source { color: var(--muted-foreground); }
+    #livekit-sales-battlecard .lk-source a { color: inherit; }
+    #livekit-sales-battlecard .lk-flow {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 26px minmax(0, 1fr) 26px minmax(0, 1fr);
+      gap: calc(var(--unit) * .5);
+      align-items: center;
+    }
+    #livekit-sales-battlecard .lk-node {
+      display: grid;
+      align-content: start;
+      gap: calc(var(--unit) * .25);
+      padding: .8rem 1rem;
+      background: var(--flow-fill);
+      border-radius: .65rem;
+      align-self: stretch;
+    }
+    #livekit-sales-battlecard .lk-connector {
+      color: var(--flow-link);
+      font-size: 1.45rem;
+      text-align: center;
+    }
+    #livekit-sales-battlecard figcaption { margin-top: var(--unit); }
+    #livekit-sales-battlecard .lk-pair {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--unit) calc(var(--unit) * 1.5);
+    }
+    #livekit-sales-battlecard ul { padding-inline-start: calc(var(--unit) * 1.2); }
+    #livekit-sales-battlecard li + li { margin-top: calc(var(--unit) * .25); }
+    #livekit-sales-battlecard .lk-match {
+      display: grid;
+      grid-template-columns: minmax(112px, .7fr) minmax(0, 3fr);
+      gap: calc(var(--unit) * .25) var(--unit);
+      padding-block: calc(var(--unit) * .55);
+      border-top: 1px solid var(--border);
+    }
+    #livekit-sales-battlecard details { border-top: 1px solid var(--border); }
+    #livekit-sales-battlecard summary {
+      cursor: pointer;
+      padding-block: .65rem;
+    }
+    #livekit-sales-battlecard details > p { padding: 0 0 calc(var(--unit) * .75) var(--unit); }
+    @media (max-width: 530px) {
+      #livekit-sales-battlecard .lk-pair { grid-template-columns: 1fr; }
+      #livekit-sales-battlecard .lk-flow {
+        grid-template-columns: 1fr;
+        gap: calc(var(--unit) * .2);
+      }
+      #livekit-sales-battlecard .lk-connector { transform: rotate(90deg); justify-self: center; }
+      #livekit-sales-battlecard .lk-match { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+<main id="livekit-sales-battlecard" aria-labelledby="livekit-battlecard-title">
+  <header>
+    <h1 id="livekit-battlecard-title">LiveKit sales battlecard</h1>
+    <p><strong>Opening pitch.</strong> LiveKit gives engineering teams the real-time media and agent framework to build voice AI for the web, apps, and phone calls. Teams can choose their models and how much infrastructure to run themselves.</p>
+  </header>
+
+  <section aria-labelledby="lk-stack-title">
+    <h2 id="lk-stack-title">How LiveKit fits together</h2>
+    <figure>
+      <div class="lk-flow">
+        <div class="lk-node">
+          <h3>Channels</h3>
+          <p>Web, mobile, and phone calls</p>
+        </div>
+        <span class="lk-connector" aria-hidden="true">⇄</span>
+        <div class="lk-node">
+          <h3>LiveKit transport</h3>
+          <p>WebRTC for live audio, video, and data. SIP connects phone calls.</p>
+        </div>
+        <span class="lk-connector" aria-hidden="true">⇄</span>
+        <div class="lk-node">
+          <h3>LiveKit Agents</h3>
+          <p>Turn-taking, tool calls, and your choice of speech and language models</p>
+        </div>
+      </div>
+      <figcaption>
+        <p><strong>Deployment choice.</strong> LiveKit Cloud can host the media and agents. Teams can also self-host the open-source media server and run agent workers on their own infrastructure.</p>
+        <p class="text-small lk-source"><a href="https://github.com/livekit/livekit">Media server</a> · <a href="https://docs.livekit.io/telephony/">Telephony</a> · <a href="https://docs.livekit.io/agents/models/">Model options</a> · <a href="https://docs.livekit.io/intro/cloud/">Cloud</a> · <a href="https://docs.livekit.io/transport/self-hosting/">Self-hosting</a></p>
+      </figcaption>
+    </figure>
+  </section>
+
+  <div class="lk-pair">
+    <section aria-labelledby="lk-fit-title">
+      <h2 id="lk-fit-title">When to pitch</h2>
+      <p><strong>Strong fit.</strong> Engineering-led teams building a custom assistant, call automation, or a voice feature inside a product. Lead with control over the conversation, model stack, and deployment.</p>
+      <p><strong>Weaker fit.</strong> An operations team needs a ready-made phone workflow and has no engineering owner.</p>
+    </section>
+    <section aria-labelledby="lk-discover-title">
+      <h2 id="lk-discover-title">Ask on the first call</h2>
+      <ul>
+        <li>Where do conversations happen today?</li>
+        <li>What action must the agent complete and when should it hand off to a person?</li>
+        <li>Which carriers, models, or hosting constraints must we work with?</li>
+      </ul>
+    </section>
+  </div>
+
+  <section aria-labelledby="lk-compare-title">
+    <h2 id="lk-compare-title">Competitive matchups</h2>
+    <dl>
+      <div class="lk-match">
+        <dt>Vapi</dt>
+        <dd><strong>They want a quick phone pilot.</strong> Vapi’s dashboard quickstart is a good baseline. Show LiveKit if they need deeper control over the in-app experience, media, or agent code. <a class="text-small lk-source" href="https://docs.vapi.ai/assistants/quickstart">Vapi quickstart</a></dd>
+      </div>
+      <div class="lk-match">
+        <dt>Twilio ConversationRelay</dt>
+        <dd><strong>They already build on Twilio Voice.</strong> Compare its WebSocket-based voice integration with LiveKit’s WebRTC rooms and agent framework. If they want to keep their carrier, check SIP options. <a class="text-small lk-source" href="https://www.twilio.com/docs/voice/conversationrelay/websocket-messages">Twilio docs</a></dd>
+      </div>
+      <div class="lk-match">
+        <dt>Pipecat</dt>
+        <dd><strong>They want a modular agent framework.</strong> Compare LiveKit Agents with their preferred Pipecat pipeline. Pipecat can also use LiveKit as its transport. <a class="text-small lk-source" href="https://docs.pipecat.ai/pipecat/learn/transports">Pipecat transports</a></dd>
+      </div>
+    </dl>
+  </section>
+
+  <section aria-labelledby="lk-objections-title">
+    <h2 id="lk-objections-title">Practice the objections</h2>
+    <div>
+      <details>
+        <summary>“Why pay for Cloud if the server is open source?”</summary>
+        <p>“Who would own media infrastructure, capacity, and on-call? Let’s compare that operating cost with managed media and agent hosting.” <a class="text-small lk-source" href="https://docs.livekit.io/deploy/agents/">Cloud deployment</a></p>
+      </details>
+      <details>
+        <summary>“How do we know it will feel fast?”</summary>
+        <p>“Let’s measure from the end of the user’s speech to the first audible reply on your real calls. We’ll test interruptions and use session traces to find where time goes.” <a class="text-small lk-source" href="https://docs.livekit.io/testing/observability/">Observability</a></p>
+      </details>
+      <details>
+        <summary>“What will a call actually cost us?”</summary>
+        <p>“Let’s price your call mix. Include media, phone charges, agent compute, and model usage where applicable. Then compare cost per successfully completed task.” <a class="text-small lk-source" href="https://livekit.com/pricing">LiveKit pricing</a></p>
+      </details>
+    </div>
+  </section>
+
+  <section aria-labelledby="lk-proof-title">
+    <h2 id="lk-proof-title">What to prove in a pilot</h2>
+    <p>Run one real workflow on the buyer’s main channel. Interrupt the agent mid-reply, execute a real tool action, and test human handoff if required. Agree up front on median and 95th-percentile reply latency, task success rate, and cost per completed task.</p>
+    <p><strong>Customer example.</strong> LiveKit’s account of ChatGPT Advanced Voice shows how its client SDK and Cloud transport carry audio between the app and OpenAI’s voice agent. <a class="text-small lk-source" href="https://livekit.com/blog/openai-livekit-partnership-advanced-voice-realtime-api">OpenAI partnership</a></p>
+  </section>
+</main>
+</body>
+</html>
