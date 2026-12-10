@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Study LiveKit's real-time media SDKs, buyer fit, competitive options, and common sales objections.">
+  <title>LiveKit SDK sales battlecard</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+  <link rel="stylesheet" href="../battlecard.css">
+</head>
+<body>
+<main class="battlecard" aria-labelledby="sdk-title">
+  <header>
+    <h1 id="sdk-title">LiveKit SDK sales battlecard</h1>
+    <p><strong>Opening pitch.</strong> Use LiveKit’s client SDKs to build live audio, video, and data into your own app. Your team controls the user experience, and the same room model works with LiveKit Cloud or a self-hosted LiveKit server.</p>
+  </header>
+
+  <section aria-labelledby="sdk-stack-title">
+    <h2 id="sdk-stack-title">How an app connects</h2>
+    <figure>
+      <div class="lk-flow">
+        <div class="lk-node">
+          <h3>Your backend</h3>
+          <p>Signs a join token that identifies the participant and grants room permissions.</p>
+        </div>
+        <span class="lk-connector" aria-hidden="true">→</span>
+        <div class="lk-node">
+          <h3>Client SDK</h3>
+          <p>Uses the token to join the room, publish local tracks, subscribe to remote tracks, and exchange data.</p>
+        </div>
+        <span class="lk-connector" aria-hidden="true">⇄</span>
+        <div class="lk-node">
+          <h3>LiveKit room</h3>
+          <p>The media server routes audio and video between participants and relays room data.</p>
+        </div>
+      </div>
+      <figcaption>
+        <p><strong>Choose the SDK by where the code runs.</strong> Use the client SDK for your app’s platform, such as JavaScript on the web, Swift, Android, Flutter, or React Native. React components and hooks can speed up UI work. Server SDKs support backend jobs such as issuing tokens and managing participants.</p>
+        <p class="text-small lk-source"><a href="https://docs.livekit.io/transport/sdk-platforms/">Client platforms</a> · <a href="https://docs.livekit.io/reference/components/react/">React components</a> · <a href="https://docs.livekit.io/frontends/reference/tokens-grants/">Token grants</a> · <a href="https://docs.livekit.io/reference/other/roomservice-api/">Room service API</a> · <a href="https://docs.livekit.io/transport/self-hosting/">Self-hosting</a></p>
+      </figcaption>
+    </figure>
+  </section>
+
+  <div class="lk-pair">
+    <section aria-labelledby="sdk-fit-title">
+      <h2 id="sdk-fit-title">When to pitch</h2>
+      <p><strong>Strong fit.</strong> Product teams building a custom in-app call, live classroom, or collaboration feature across web and mobile. Lead with control over the interface, track behavior, and deployment.</p>
+      <p><strong>Weaker fit.</strong> The buyer can meet the need with a meeting link or an embedded call widget and has little engineering time.</p>
+    </section>
+    <section aria-labelledby="sdk-discovery-title">
+      <h2 id="sdk-discovery-title">Ask on the first call</h2>
+      <ul>
+        <li>What happens before, during, and after a call inside your app?</li>
+        <li>Which browsers and devices are required, and how many people publish media at once?</li>
+        <li>Who can publish, record, or moderate? What hosting requirements apply?</li>
+      </ul>
+    </section>
+  </div>
+
+  <section aria-labelledby="sdk-compare-title">
+    <h2 id="sdk-compare-title">Competitive matchups</h2>
+    <dl>
+      <div class="lk-match">
+        <dt>Daily</dt>
+        <dd><strong>They need an embedded call quickly.</strong> Daily offers a ready-made call UI and a custom SDK. Compare the effort to ship the buyer’s actual workflow. Bring LiveKit’s self-hosting option into the discussion if it’s a requirement. <a class="text-small lk-source" href="https://www.daily.co/products/video-sdk/">Daily Video SDK</a></dd>
+      </div>
+      <div class="lk-match">
+        <dt>Agora RTC SDK</dt>
+        <dd><strong>They’re evaluating cross-platform RTC.</strong> Compare the same workflow on their required devices and networks. Ask who should operate the media backend and check the capabilities each SDK offers on the required platforms. <a class="text-small lk-source" href="https://docs.agora.io/en/realtime-media/rtc">Agora RTC overview</a></dd>
+      </div>
+      <div class="lk-match">
+        <dt>Build on WebRTC</dt>
+        <dd><strong>They want to own the stack.</strong> A small peer-to-peer use case may justify a direct build. For a multiparty workflow, include signaling, TURN relay, room permissions, media routing, and reconnect behavior in the effort comparison. <a class="text-small lk-source" href="https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API/Connectivity">WebRTC connectivity</a></dd>
+      </div>
+    </dl>
+  </section>
+
+  <section aria-labelledby="sdk-objections-title">
+    <h2 id="sdk-objections-title">Practice the objections</h2>
+    <div>
+      <details>
+        <summary>“Can we keep our own call interface?”</summary>
+        <p>“Yes. Use the client SDK for room and track events and render your own interface. If you use React, start with the available components or use the hooks to build your own controls.” <a class="text-small lk-source" href="https://docs.livekit.io/reference/components/react/guide/">React guidance</a></p>
+      </details>
+      <details>
+        <summary>“What happens when someone switches networks?”</summary>
+        <p>“The SDK handles reconnection and exposes connection events. Let’s switch from Wi-Fi to cellular on a real device and verify that your UI tells the user what is happening and recovers the call.” <a class="text-small lk-source" href="https://docs.livekit.io/intro/basics/connect/">Connection and reconnection</a></p>
+      </details>
+      <details>
+        <summary>“Can we start on Cloud and move to our own infrastructure?”</summary>
+        <p>“The SDK connects to a LiveKit server using a URL and a token. For a move, plan for networking, capacity, and operations. Check which services the app uses, such as recording or streaming, and include those in the migration test.” <a class="text-small lk-source" href="https://docs.livekit.io/transport/self-hosting/">Self-hosting overview</a></p>
+      </details>
+    </div>
+  </section>
+
+  <section aria-labelledby="sdk-pilot-title">
+    <h2 id="sdk-pilot-title">What to prove in a pilot</h2>
+    <p>Join the same room from the buyer’s highest-priority browser and mobile device. Start a call, switch networks mid-call, and check that a listen-only participant cannot publish. Include screen sharing if it’s required. Agree on join success rate, 95th-percentile time from join to first remote audio, and recovery time after a network switch.</p>
+    <p>For a voice agent opportunity, use the <a class="lk-source" href="../livekit/">LiveKit voice AI battlecard</a>.</p>
+  </section>
+</main>
+</body>
+</html>

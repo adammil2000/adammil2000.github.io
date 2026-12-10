@@ -6,94 +6,10 @@
   <meta name="description" content="Study LiveKit's voice AI platform, buyer fit, competitors, and common sales objections.">
   <title>LiveKit sales battlecard</title>
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
-  <style>
-    :root {
-      color-scheme: light dark;
-      --foreground: light-dark(#172230, #eaf0f7);
-      --background: light-dark(#f9fbfe, #161b23);
-      --muted-foreground: light-dark(#495b70, #b1c1d3);
-      --border: light-dark(#c8d5e3, #3d4d60);
-      --flow-fill: light-dark(#e5effa, #23364b);
-      --flow-link: light-dark(#245782, #a5cff0);
-    }
-    body {
-      margin: 0;
-      background: var(--background);
-      color: var(--foreground);
-      font: 1rem/1.55 system-ui, sans-serif;
-    }
-    #livekit-sales-battlecard {
-      --unit: 1rem;
-      max-width: 62rem;
-      margin-inline: auto;
-      padding: clamp(1rem, 3vw, 2rem);
-    }
-    #livekit-sales-battlecard :is(h1, h2, h3, p, figure, ul, dl, dd) { margin: 0; }
-    #livekit-sales-battlecard > * + :is(section, .lk-pair) { margin-top: calc(var(--unit) * 1.45); }
-    #livekit-sales-battlecard h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.1; }
-    #livekit-sales-battlecard h2 { font-size: 1.25rem; line-height: 1.25; }
-    #livekit-sales-battlecard h3 { font-size: 1.04rem; }
-    #livekit-sales-battlecard h1 + p { margin-top: calc(var(--unit) * .5); }
-    #livekit-sales-battlecard h2 + :is(p, ul, dl, div, figure) { margin-top: calc(var(--unit) * .5); }
-    #livekit-sales-battlecard p + p { margin-top: calc(var(--unit) * .45); }
-    #livekit-sales-battlecard :is(h3, dt, strong, summary) { font-weight: 600; }
-    #livekit-sales-battlecard .text-small { font-size: .875rem; }
-    #livekit-sales-battlecard .lk-source { color: var(--muted-foreground); }
-    #livekit-sales-battlecard .lk-source a { color: inherit; }
-    #livekit-sales-battlecard .lk-flow {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) 26px minmax(0, 1fr) 26px minmax(0, 1fr);
-      gap: calc(var(--unit) * .5);
-      align-items: center;
-    }
-    #livekit-sales-battlecard .lk-node {
-      display: grid;
-      align-content: start;
-      gap: calc(var(--unit) * .25);
-      padding: .8rem 1rem;
-      background: var(--flow-fill);
-      border-radius: .65rem;
-      align-self: stretch;
-    }
-    #livekit-sales-battlecard .lk-connector {
-      color: var(--flow-link);
-      font-size: 1.45rem;
-      text-align: center;
-    }
-    #livekit-sales-battlecard figcaption { margin-top: var(--unit); }
-    #livekit-sales-battlecard .lk-pair {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: var(--unit) calc(var(--unit) * 1.5);
-    }
-    #livekit-sales-battlecard ul { padding-inline-start: calc(var(--unit) * 1.2); }
-    #livekit-sales-battlecard li + li { margin-top: calc(var(--unit) * .25); }
-    #livekit-sales-battlecard .lk-match {
-      display: grid;
-      grid-template-columns: minmax(112px, .7fr) minmax(0, 3fr);
-      gap: calc(var(--unit) * .25) var(--unit);
-      padding-block: calc(var(--unit) * .55);
-      border-top: 1px solid var(--border);
-    }
-    #livekit-sales-battlecard details { border-top: 1px solid var(--border); }
-    #livekit-sales-battlecard summary {
-      cursor: pointer;
-      padding-block: .65rem;
-    }
-    #livekit-sales-battlecard details > p { padding: 0 0 calc(var(--unit) * .75) var(--unit); }
-    @media (max-width: 530px) {
-      #livekit-sales-battlecard .lk-pair { grid-template-columns: 1fr; }
-      #livekit-sales-battlecard .lk-flow {
-        grid-template-columns: 1fr;
-        gap: calc(var(--unit) * .2);
-      }
-      #livekit-sales-battlecard .lk-connector { transform: rotate(90deg); justify-self: center; }
-      #livekit-sales-battlecard .lk-match { grid-template-columns: 1fr; }
-    }
-  </style>
+  <link rel="stylesheet" href="../battlecard.css">
 </head>
 <body>
-<main id="livekit-sales-battlecard" aria-labelledby="livekit-battlecard-title">
+<main class="battlecard" aria-labelledby="livekit-battlecard-title">
   <header>
     <h1 id="livekit-battlecard-title">LiveKit sales battlecard</h1>
     <p><strong>Opening pitch.</strong> LiveKit gives engineering teams the real-time media and agent framework to build voice AI for the web, apps, and phone calls. Teams can choose their models and how much infrastructure to run themselves.</p>
