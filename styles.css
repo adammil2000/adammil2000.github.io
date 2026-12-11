@@ -32,7 +32,7 @@ a { color: var(--link); }
 :focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
 
 .shell {
-  width: min(100% - 2 * clamp(1rem, 4vw, 2rem), 72rem);
+  width: min(100% - 2 * clamp(1rem, 4vw, 2rem), 79rem);
   margin-inline: auto;
 }
 
@@ -51,6 +51,7 @@ a { color: var(--link); }
   color: #fff;
   background-color: #263a45;
   background-image:
+    linear-gradient(90deg, rgb(13 24 32 / .66), rgb(13 24 32 / .38) 30%, transparent 58%),
     linear-gradient(0deg, rgb(13 24 32 / .94), rgb(13 24 32 / .65) 35%, transparent 82%),
     url("portfolio-mountain.jpg");
   background-position: center 24%;
@@ -59,8 +60,8 @@ a { color: var(--link); }
 .hero-inner {
   display: flex;
   align-items: end;
-  min-block-size: clamp(9rem, 15vw, 13rem);
-  padding-block: 1.25rem;
+  min-block-size: clamp(8.5rem, 11vw, 10rem);
+  padding-block: 1rem;
 }
 .hero h1 {
   margin: 0;
@@ -76,15 +77,17 @@ a { color: var(--link); }
   line-height: 1.2;
 }
 
-main { padding-block: clamp(1.5rem, 4vw, 2.75rem) 4rem; }
+main { padding-block: 1.25rem 4rem; }
 .intro {
-  margin: 0 0 clamp(1.75rem, 4vw, 2.75rem);
+  margin: 0 0 1rem;
   color: var(--muted);
-  font-size: clamp(1.125rem, 2vw, 1.25rem);
+  font-size: 1rem;
+  line-height: 1.4;
 }
 section + section { margin-block-start: 2.75rem; }
 h2 {
-  margin: 0 0 1rem;
+  margin: 0 0 .65rem;
+  margin-inline-start: -.375rem;
   font-size: clamp(1.5rem, 2.6vw, 2rem);
   line-height: 1.2;
 }
@@ -107,6 +110,7 @@ h2 {
   --card-accent: #8fffe1;
 }
 @media (min-width: 46rem) {
+  main h2 { margin-inline-start: -.875rem; }
   .catalog { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (min-width: 64rem) {
@@ -138,6 +142,7 @@ h2 {
 .sample-details {
   min-inline-size: 0;
   padding: 1rem;
+  line-height: 1.38;
   border: 1px solid var(--card-border);
   border-block-start: 2px solid var(--card-accent);
   background: var(--card-background);
@@ -301,6 +306,17 @@ html:has(.pdf-viewer:modal) { overflow: hidden; }
 }
 .pdf-viewer-bar a:hover { background: var(--page); }
 .pdf-viewer iframe { width: 100%; height: 100%; border: 0; background: var(--page); }
+
+@media screen and (min-width: 64rem) and (max-height: 48rem) {
+  .hero-inner { min-block-size: 7rem; padding-block: .75rem; }
+  .hero h1 { font-size: 2.5rem; }
+  .hero h1 span { font-size: 1.25rem; }
+  main { padding-block-start: 1rem; }
+  .intro { margin-block-end: .75rem; }
+  h2 { font-size: 1.75rem; }
+  .catalog { row-gap: .75rem; }
+  .sample-details { padding-block: .75rem; }
+}
 
 @media (max-width: 34rem) {
   .hero { background-position: 51% 40%; }
