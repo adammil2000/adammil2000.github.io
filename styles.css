@@ -18,7 +18,7 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scrollbar-gutter: stable; }
-body { margin: 0; }
+body { margin: 0; font-size: .9375rem; }
 button, code { font: inherit; }
 code, h1, h2, h3, h4 { font-weight: 600; }
 a { color: var(--link); }
@@ -55,14 +55,14 @@ a { color: var(--link); }
 }
 .hero h1 {
   margin: 0;
-  font-size: calc(clamp(2.25rem, 4vw, 3.25rem) + .25rem);
+  font-size: calc(clamp(2.25rem, 4vw, 3.25rem) + .5rem);
   line-height: 1;
   text-shadow: 0 1px 3px #000, 0 1px .5rem #000;
 }
 .hero h1 span {
   display: block;
   margin-block-start: .45rem;
-  font-size: calc(clamp(1.125rem, 2.1vw, 1.5rem) + .125rem);
+  font-size: calc(clamp(1.125rem, 2.1vw, 1.5rem) + .25rem);
   font-weight: 400;
   line-height: 1.2;
 }
@@ -76,7 +76,7 @@ main {
   margin: 0 0 1rem;
   margin-inline-start: var(--intro-indent);
   color: var(--muted);
-  font-size: 1rem;
+  font-style: italic;
   line-height: 1.4;
 }
 main > section {
@@ -87,7 +87,7 @@ section + section { margin-block-start: 2.75rem; }
 h2 {
   margin: 0 0 .65rem;
   margin-inline-start: calc(-1 * var(--heading-outdent));
-  font-size: clamp(1.5rem, 2.6vw, 2rem);
+  font-size: calc(clamp(1.5rem, 2.6vw, 2rem) - .125rem);
   line-height: 1.2;
 }
 
@@ -144,7 +144,7 @@ h2 {
   background: #132940;
   color: #d7e4f7;
   clip-path: polygon(0 0, calc(100% - .45rem) 0, 100% .45rem, 100% 100%, 0 100%);
-  font-size: .8rem;
+  font-size: .75rem;
   font-weight: 600;
   line-height: 1.25;
   text-transform: uppercase;
@@ -152,7 +152,7 @@ h2 {
 .sample-details {
   min-inline-size: 0;
   padding: 1rem;
-  font-size: .9375rem;
+  font-size: .875rem;
   line-height: 1.45;
   border: 1px solid var(--card-border);
   border-block-start: 2px solid var(--card-accent);
@@ -167,7 +167,7 @@ h2 {
 .catalog article:is(:hover, :focus-within) h3 { color: var(--card-action); }
 .sample-details h3 {
   margin: 0 0 .45rem;
-  font-size: clamp(1.375rem, 1.75vw, 1.5rem);
+  font-size: calc(clamp(1.375rem, 1.75vw, 1.5rem) - .125rem);
   line-height: 1.15;
 }
 .sample-details p, .sample-details ul { color: var(--muted); }
@@ -207,7 +207,7 @@ h2 {
   color: #000;
   cursor: pointer;
   box-shadow: inset 0 -3px #ad9c8c, 2px 3px #000;
-  font-size: .8125rem;
+  font-size: .75rem;
   font-weight: 600;
   line-height: 1.1;
   text-transform: uppercase;
@@ -235,7 +235,7 @@ h2 {
   display: grid;
   grid-template-rows: auto 1fr auto;
 }
-.tutorial-catalog .sample-details p { font-size: 1.04rem; }
+.tutorial-catalog .sample-details p { font-size: .975rem; }
 .tutorial-embed summary {
   display: grid;
   grid-template-areas: "preview";
@@ -331,7 +331,7 @@ html:has(.pdf-viewer:modal) { overflow: hidden; }
 .pdf-viewer-bar h4 {
   flex: 1 1 15rem;
   margin: 0;
-  font-size: 1.2rem;
+  font-size: 1.125rem;
   line-height: 1.2;
 }
 .pdf-viewer-bar a {
@@ -344,11 +344,11 @@ html:has(.pdf-viewer:modal) { overflow: hidden; }
 
 @media screen and (min-width: 64rem) and (max-height: 48rem) {
   .hero-inner { min-block-size: calc(7rem + 120px); padding-block: .75rem; }
-  .hero h1 { font-size: 2.75rem; }
-  .hero h1 span { font-size: 1.375rem; }
+  .hero h1 { font-size: 3rem; }
+  .hero h1 span { font-size: 1.5rem; }
   main { padding-block-start: 1rem; }
   .intro { margin-block-end: .75rem; }
-  h2 { font-size: 1.75rem; }
+  h2 { font-size: 1.625rem; }
 }
 
 @media (max-width: 34rem) {
