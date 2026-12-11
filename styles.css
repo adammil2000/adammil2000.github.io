@@ -49,7 +49,7 @@ a { color: var(--link); }
 }
 .hero-inner {
   display: flex;
-  align-items: end;
+  align-items: center;
   min-block-size: calc(clamp(8.5rem, 11vw, 10rem) + 80px);
   padding-block: 1rem;
 }
