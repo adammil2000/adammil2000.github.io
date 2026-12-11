@@ -55,14 +55,14 @@ a { color: var(--link); }
 }
 .hero h1 {
   margin: 0;
-  font-size: clamp(2.25rem, 4vw, 3.25rem);
+  font-size: calc(clamp(2.25rem, 4vw, 3.25rem) + .25rem);
   line-height: 1;
   text-shadow: 0 1px 3px #000, 0 1px .5rem #000;
 }
 .hero h1 span {
   display: block;
   margin-block-start: .45rem;
-  font-size: clamp(1.125rem, 2.1vw, 1.5rem);
+  font-size: calc(clamp(1.125rem, 2.1vw, 1.5rem) + .125rem);
   font-weight: 400;
   line-height: 1.2;
 }
@@ -346,8 +346,8 @@ html:has(.pdf-viewer:modal) { overflow: hidden; }
 
 @media screen and (min-width: 64rem) and (max-height: 48rem) {
   .hero-inner { min-block-size: calc(7rem + 80px); padding-block: .75rem; }
-  .hero h1 { font-size: 2.5rem; }
-  .hero h1 span { font-size: 1.25rem; }
+  .hero h1 { font-size: 2.75rem; }
+  .hero h1 span { font-size: 1.375rem; }
   main { padding-block-start: 1rem; }
   .intro { margin-block-end: .75rem; }
   h2 { font-size: 1.75rem; }
