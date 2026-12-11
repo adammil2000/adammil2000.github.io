@@ -42,10 +42,11 @@ a { color: var(--link); }
 
 .hero {
   color: #fff;
-  background-color: #263a45;
+  background-color: var(--page);
   background-image: url("portfolio-mountain.jpg");
-  background-position: center 24%;
-  background-size: cover;
+  background-position: center 31%;
+  background-repeat: no-repeat;
+  background-size: clamp(50rem, 92%, 90rem) auto;
 }
 .hero-inner {
   display: flex;
@@ -147,7 +148,6 @@ h2 {
   font-size: .8rem;
   font-weight: 600;
   line-height: 1.25;
-  letter-spacing: .05em;
   text-transform: uppercase;
 }
 .sample-details {
@@ -211,7 +211,6 @@ h2 {
   font-size: .8125rem;
   font-weight: 600;
   line-height: 1.1;
-  letter-spacing: .05em;
   text-transform: uppercase;
   text-decoration: none;
 }
@@ -358,7 +357,7 @@ html:has(.pdf-viewer:modal) { overflow: hidden; }
   .catalog { margin-inline: .375rem; }
   .sample-details { box-shadow: 0 5px #040b17; }
   .open-sample, .tutorial-watch { box-shadow: inset 0 -3px #ad9c8c, 0 3px #000; }
-  .hero { background-position: 51% 40%; }
+  .hero { background-position: center top; }
   .hero-inner { padding-block: 1rem; }
   .pdf-viewer { width: calc(100% - 1rem); height: calc(100dvh - 2rem); }
   .pdf-viewer-bar h4 { flex-basis: 100%; }
