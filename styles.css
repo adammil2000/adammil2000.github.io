@@ -83,6 +83,23 @@ a { color: var(--link); }
   font-style: italic;
   line-height: 1.4;
 }
+.writing-process {
+  margin-block-start: 1.25rem;
+  padding: 1rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-block-start: 2px solid var(--link);
+}
+.writing-process h2 {
+  margin: 0 0 .65rem;
+  font-size: 1.25rem;
+}
+.writing-process ul {
+  margin: 0;
+  padding-inline-start: 1.125rem;
+  color: var(--muted);
+}
+.writing-process li + li { margin-block-start: .35rem; }
 main {
   --section-indent: 1.5rem;
   --heading-outdent: .375rem;
@@ -131,6 +148,25 @@ h2 {
 }
 @media screen and (min-width: 80rem) {
   main { --section-indent: 3rem; }
+  .work-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 15rem;
+    align-items: start;
+    column-gap: 1.5rem;
+    width: min(100% - 3rem, 88rem);
+    margin-inline: auto;
+  }
+  .work-layout > main {
+    grid-area: 1 / 1;
+    padding-inline-end: calc(var(--section-indent) + var(--heading-outdent));
+  }
+  .work-layout > .shell { width: 100%; }
+  .writing-process { grid-area: 1 / 2; }
+}
+@media screen and (80rem <= width < 88rem) {
+  .work-layout { grid-template-columns: minmax(0, 1fr) 14.5rem; column-gap: .875rem; }
+  .work-layout > main { --section-indent: 2rem; }
+  .catalog { column-gap: 1.125rem; }
 }
 @media (min-width: 64rem) {
   .catalog:not(.tutorial-catalog) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -356,6 +392,7 @@ html:has(.pdf-viewer:modal) { overflow: hidden; }
   .hero h1 { font-size: 3rem; }
   .hero h1 span { font-size: 1.5rem; }
   main { padding-block-start: 1rem; }
+  .writing-process { margin-block-start: 1rem; }
   h2 { font-size: 1.625rem; }
 }
 
@@ -374,6 +411,8 @@ html:has(.pdf-viewer:modal) { overflow: hidden; }
   :root, .hero { color-scheme: light; background: transparent; color: #111; }
   .hero-inner { display: block; min-block-size: 0; padding-block: .75rem; text-shadow: none; }
   .intro { margin-block-start: .5rem; }
+  .writing-process { background: transparent; border-color: #111; }
+  .writing-process ul { color: #111; }
   main { --section-indent: 0rem; --heading-outdent: 0rem; padding-block: .5rem; }
   .catalog { display: block; margin-inline-start: 0; }
   .catalog article { margin-block-end: .5rem; break-inside: avoid; }
