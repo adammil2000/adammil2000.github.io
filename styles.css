@@ -83,26 +83,49 @@ a { color: var(--link); }
   font-style: italic;
   line-height: 1.4;
 }
-.writing-process {
-  margin-block-start: 1.25rem;
-  padding: 1rem;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-block-start: 2px solid var(--link);
-}
-.writing-process h2 {
-  margin: 0 0 .65rem;
-  font-size: 1.25rem;
-}
-.writing-process ul {
-  margin: 0;
-  padding-inline-start: 1.125rem;
-  color: var(--muted);
-}
-.writing-process li + li { margin-block-start: .35rem; }
-main {
+.work-layout {
   --section-indent: 1.5rem;
   --heading-outdent: .375rem;
+  --heading-size: calc(clamp(1.5rem, 2.6vw, 2rem) - .125rem);
+  --catalog-indent: clamp(.625rem, 1.65vw, 1.5rem);
+}
+.writing-process { margin-block-start: 1.25rem; }
+.writing-process h2 {
+  margin-inline-start: var(--section-indent);
+}
+.process-steps {
+  list-style: none;
+  margin: 0;
+  margin-inline-start: calc(var(--section-indent) + var(--heading-outdent) + var(--catalog-indent));
+  padding: 1rem;
+  background: var(--card-background);
+  border: 1px solid var(--card-border);
+  border-block-start: 2px solid var(--card-accent);
+  box-shadow: 5px 6px #040b17;
+  color: #fff8ec;
+  font-size: .875rem;
+  line-height: 1.45;
+}
+.process-steps li {
+  display: grid;
+  grid-template-columns: 1.5rem minmax(0, 1fr);
+  column-gap: .5rem;
+  position: relative;
+}
+.process-steps li > span { text-align: center; }
+.process-steps li:not(:last-child) { padding-block-end: .875rem; }
+.process-steps li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  inset-block-end: .375rem;
+  inset-inline-start: .5625rem;
+  width: .375rem;
+  height: .375rem;
+  border: solid var(--card-accent);
+  border-width: 0 1px 1px 0;
+  transform: rotate(45deg);
+}
+main {
   padding-block: 1.25rem 4rem;
 }
 main > section {
@@ -113,19 +136,21 @@ section + section { margin-block-start: 2.75rem; }
 h2 {
   margin: 0 0 .65rem;
   margin-inline-start: calc(-1 * var(--heading-outdent));
-  font-size: calc(clamp(1.5rem, 2.6vw, 2rem) - .125rem);
+  font-size: var(--heading-size);
   line-height: 1.2;
 }
 
-.catalog {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 1rem clamp(1.25rem, 2.4vw, 2rem);
-  margin-inline-start: clamp(.625rem, 1.65vw, 1.5rem);
+.catalog, .process-steps {
   --card-background: linear-gradient(155deg, #1c4649, #122e34 62%);
   --card-hover-background: linear-gradient(155deg, #225457, #173941 68%);
   --card-border: #44757b;
   --card-accent: #b5f691;
+}
+.catalog {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem clamp(1.25rem, 2.4vw, 2rem);
+  margin-inline-start: var(--catalog-indent);
 }
 #recovery .catalog { --card-accent: #efdece; }
 #finops .catalog { --card-accent: #77d4ff; }
@@ -136,21 +161,21 @@ h2 {
   --card-accent: #8fffe1;
 }
 @media (min-width: 46rem) {
-  main { --heading-outdent: .875rem; }
+  .work-layout { --heading-outdent: .875rem; }
   .catalog { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media screen and (width < 46rem) {
   main > section { margin-inline-end: .875rem; }
 }
-@media screen and (46rem <= width < 80rem) {
-  main { --section-indent: 2rem; }
+@media screen and (46rem <= width < 64rem) {
+  .work-layout { --section-indent: 2rem; }
   main > section { margin-inline-end: 2rem; }
 }
-@media screen and (min-width: 80rem) {
-  main { --section-indent: 3rem; }
+@media screen and (min-width: 64rem) {
   .work-layout {
+    --section-indent: 2rem;
     display: grid;
-    grid-template-columns: minmax(0, 1fr) 15rem;
+    grid-template-columns: minmax(0, 1fr) clamp(15rem, 21vw, 18rem);
     align-items: start;
     column-gap: 1.5rem;
     width: min(100% - 3rem, 88rem);
@@ -162,14 +187,15 @@ h2 {
   }
   .work-layout > .shell { width: 100%; }
   .writing-process { grid-area: 1 / 2; }
+  .writing-process h2 {
+    margin-inline-start: 0;
+    font-size: min(var(--heading-size), 1.5rem);
+    line-height: calc(var(--heading-size) * 1.2);
+  }
+  .process-steps { margin-inline-start: 0; }
 }
-@media screen and (80rem <= width < 88rem) {
-  .work-layout { grid-template-columns: minmax(0, 1fr) 14.5rem; column-gap: .875rem; }
-  .work-layout > main { --section-indent: 2rem; }
-  .catalog { column-gap: 1.125rem; }
-}
-@media (min-width: 64rem) {
-  .catalog:not(.tutorial-catalog) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media screen and (min-width: 88rem) {
+  .work-layout { --section-indent: 3rem; }
 }
 .catalog + .tutorial-catalog { margin-block-start: 1.25rem; }
 .catalog article {
@@ -393,13 +419,14 @@ html:has(.pdf-viewer:modal) { overflow: hidden; }
   .hero h1 span { font-size: 1.5rem; }
   main { padding-block-start: 1rem; }
   .writing-process { margin-block-start: 1rem; }
-  h2 { font-size: 1.625rem; }
+  .work-layout { --heading-size: 1.625rem; }
 }
 
 @media (max-width: 34rem) {
   .shell { width: calc(100% - 2rem); }
-  .catalog { margin-inline: .375rem; }
-  .sample-details { box-shadow: 0 5px #040b17; }
+  .work-layout { --catalog-indent: .375rem; }
+  .catalog { margin-inline-end: var(--catalog-indent); }
+  .sample-details, .process-steps { box-shadow: 0 5px #040b17; }
   .open-sample, .tutorial-watch { box-shadow: inset 0 -3px #ad9c8c, 0 3px #000; }
   .hero { background-position: 51% 40%; }
   .hero-inner { padding-block: 1rem; }
@@ -411,9 +438,10 @@ html:has(.pdf-viewer:modal) { overflow: hidden; }
   :root, .hero { color-scheme: light; background: transparent; color: #111; }
   .hero-inner { display: block; min-block-size: 0; padding-block: .75rem; text-shadow: none; }
   .intro { margin-block-start: .5rem; }
-  .writing-process { background: transparent; border-color: #111; }
-  .writing-process ul { color: #111; }
-  main { --section-indent: 0rem; --heading-outdent: 0rem; padding-block: .5rem; }
+  .work-layout { --section-indent: 0rem; --heading-outdent: 0rem; --catalog-indent: 0rem; }
+  .process-steps { background: transparent; border-color: #111; color: #111; box-shadow: none; }
+  .process-steps li:not(:last-child)::after { border-color: #111; }
+  main { padding-block: .5rem; }
   .catalog { display: block; margin-inline-start: 0; }
   .catalog article { margin-block-end: .5rem; break-inside: avoid; }
   .sample-details, .catalog .source {
