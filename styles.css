@@ -86,7 +86,7 @@ a { color: var(--link); }
 }
 
 main {
-  --intro-indent: .75rem;
+  --intro-indent: 1.5rem;
   --heading-outdent: .375rem;
   padding-block: 1.25rem 4rem;
 }
@@ -131,12 +131,15 @@ h2 {
   main { --heading-outdent: .875rem; }
   .catalog { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
-@media screen and (46rem <= width < 77rem) {
-  main { --intro-indent: 1rem; }
-  main > section { margin-inline-end: .75rem; }
+@media screen and (width < 46rem) {
+  main > section { margin-inline-end: .875rem; }
 }
-@media screen and (min-width: 77rem) {
-  main { --intro-indent: 1.5rem; }
+@media screen and (46rem <= width < 80rem) {
+  main { --intro-indent: 2rem; }
+  main > section { margin-inline-end: 2rem; }
+}
+@media screen and (min-width: 80rem) {
+  main { --intro-indent: 3rem; }
 }
 @media (min-width: 64rem) {
   .catalog:not(.tutorial-catalog) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
