@@ -50,7 +50,7 @@ a { color: var(--link); }
 .hero-inner {
   display: flex;
   align-items: end;
-  min-block-size: clamp(8.5rem, 11vw, 10rem);
+  min-block-size: calc(clamp(8.5rem, 11vw, 10rem) + 80px);
   padding-block: 1rem;
 }
 .hero h1 {
@@ -345,7 +345,7 @@ html:has(.pdf-viewer:modal) { overflow: hidden; }
 .pdf-viewer iframe { width: 100%; height: 100%; border: 0; background: var(--page); }
 
 @media screen and (min-width: 64rem) and (max-height: 48rem) {
-  .hero-inner { min-block-size: 7rem; padding-block: .75rem; }
+  .hero-inner { min-block-size: calc(7rem + 80px); padding-block: .75rem; }
   .hero h1 { font-size: 2.5rem; }
   .hero h1 span { font-size: 1.25rem; }
   main { padding-block-start: 1rem; }
