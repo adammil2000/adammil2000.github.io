@@ -54,12 +54,13 @@ a { color: var(--link); }
   min-block-size: calc(clamp(8.5rem, 11vw, 10rem) + 120px);
   padding-block: 1rem;
   text-shadow:
-    -1px -1px 0 #000,
-    1px -1px 0 #000,
-    -1px 1px 0 #000,
-    1px 1px 0 #000,
-    0 2px 4px #000,
-    0 3px 12px #000;
+    -1.5px -1.5px 0 #000,
+    1.5px -1.5px 0 #000,
+    -1.5px 1.5px 0 #000,
+    1.5px 1.5px 0 #000,
+    0 0 3px #000,
+    0 3px 6px #000,
+    0 4px 16px #000;
 }
 .hero h1 {
   grid-row: 2;
