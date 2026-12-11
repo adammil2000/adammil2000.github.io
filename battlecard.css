@@ -1,11 +1,11 @@
 :root {
-  color-scheme: light dark;
-  --foreground: light-dark(#172230, #eaf0f7);
-  --background: light-dark(#f9fbfe, #161b23);
-  --muted-foreground: light-dark(#495b70, #b1c1d3);
-  --border: light-dark(#c8d5e3, #3d4d60);
-  --flow-fill: light-dark(#e5effa, #23364b);
-  --flow-link: light-dark(#245782, #a5cff0);
+  color-scheme: dark;
+  --foreground: #eaf0f7;
+  --background: #161b23;
+  --muted-foreground: #b1c1d3;
+  --border: #3d4d60;
+  --flow-fill: #23364b;
+  --flow-link: #a5cff0;
 }
 body {
   margin: 0;
@@ -31,6 +31,7 @@ body {
 .battlecard .text-small { font-size: .875rem; }
 .battlecard .lk-source { color: var(--muted-foreground); }
 .battlecard .lk-source a { color: inherit; }
+.battlecard a { color: var(--flow-link); }
 .battlecard .lk-flow {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 26px minmax(0, 1fr) 26px minmax(0, 1fr);

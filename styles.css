@@ -6,14 +6,17 @@
 }
 
 :root {
-  color-scheme: light;
-  --page: #f5f7f8;
-  --surface: #fff;
-  --ink: #1b2832;
-  --muted: #475964;
-  --line: #d6dfe3;
+  color-scheme: dark;
+  --page: #161b23;
+  --surface: #23303d;
+  --ink: #eaf0f7;
+  --muted: #b9c6df;
+  --line: #3d4d60;
   --accent: #255a60;
   --accent-hover: #17444a;
+  --link: #a8c7e8;
+  --card-action: #f7c500;
+  --card-action-hover: #efdece;
   background: var(--page);
   color: var(--ink);
   font-family: "Source Sans 3", system-ui, sans-serif;
@@ -25,8 +28,8 @@ html { scrollbar-gutter: stable; }
 body { margin: 0; }
 button, code { font: inherit; }
 code { font-weight: 700; }
-a { color: var(--accent-hover); }
-:focus-visible { outline: 2px solid var(--accent-hover); outline-offset: 4px; }
+a { color: var(--link); }
+:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
 
 .shell {
   width: min(100% - 2 * clamp(1rem, 4vw, 2rem), 72rem);
@@ -91,15 +94,17 @@ h2 {
   grid-template-columns: minmax(0, 1fr);
   gap: 1rem clamp(1.25rem, 2.4vw, 2rem);
   --card-background: linear-gradient(155deg, #1c4649, #122e34 62%);
+  --card-hover-background: linear-gradient(155deg, #225457, #173941 68%);
   --card-border: #44757b;
-  --card-accent: #b5d69e;
+  --card-accent: #b5f691;
 }
 #recovery .catalog { --card-accent: #efdece; }
-#finops .catalog { --card-accent: #a8cdea; }
+#finops .catalog { --card-accent: #77d4ff; }
 #tutorials {
   --card-background: linear-gradient(155deg, #17395b, #10223a 62%);
+  --card-hover-background: linear-gradient(155deg, #1e4567, #142a43 68%);
   --card-border: #2d6081;
-  --card-accent: #a7dfd4;
+  --card-accent: #8fffe1;
 }
 @media (min-width: 46rem) {
   .catalog { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -124,7 +129,7 @@ h2 {
   margin: 0;
   padding: .3rem .85rem .3rem .65rem;
   background: #132940;
-  color: #edf3fa;
+  color: #d7e4f7;
   clip-path: polygon(0 0, calc(100% - .45rem) 0, 100% .45rem, 100% 100%, 0 100%);
   font-size: .875rem;
   font-weight: 700;
@@ -140,16 +145,17 @@ h2 {
   box-shadow: 0 .2rem .55rem rgb(13 24 32 / .19);
 }
 .catalog article:is(:hover, :focus-within) .sample-details {
-  border-color: var(--card-accent);
+  background: var(--card-hover-background);
+  border-color: var(--card-action);
 }
+.catalog article:is(:hover, :focus-within) h3 { color: var(--card-action); }
 .sample-details h3 {
   margin: 0 0 .5rem;
   font-size: clamp(1.25rem, 2vw, 1.5rem);
   line-height: 1.17;
 }
-.sample-details p, .sample-details ul { color: #e0e9f1; }
-.sample-details a { color: #c4f1ed; }
-.sample-details a:focus-visible { outline-color: #c4f1ed; }
+.sample-details p, .sample-details ul { color: var(--muted); }
+.sample-details a { color: var(--link); }
 .sample-details p { margin: 0 0 .5rem; }
 .sample-details ul {
   margin: 0;
@@ -176,13 +182,26 @@ h2 {
 }
 .open-sample, .tutorial-watch {
   justify-self: end;
+  gap: .4rem;
   margin-block-start: .375rem;
+  background: var(--card-action);
+  color: #000;
+}
+.catalog article:is(:hover, :focus-within) :is(.open-sample, .tutorial-watch) {
+  background: var(--card-action-hover);
+}
+.open-sample::after, .tutorial-watch::after {
+  content: "";
+  width: .5rem;
+  height: .5rem;
+  background: currentColor;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 75% 100%, 75% 42%, 17% 100%, 0 83%, 58% 25%, 0 25%);
 }
 .open-sample--button-only { position: relative; }
 .open-sample::before { content: ""; position: absolute; inset: 0; }
 .open-sample:focus-visible { outline: none; }
 .open-sample:focus-visible::before {
-  outline: 2px solid var(--accent-hover);
+  outline: 2px solid var(--card-action);
   outline-offset: 4px;
   border-radius: .5rem;
 }
@@ -201,6 +220,10 @@ h2 {
   position: absolute;
   inset: 0;
   z-index: 1;
+}
+.tutorial-embed summary:focus-visible::before {
+  outline: 2px solid var(--card-accent);
+  outline-offset: 3px;
 }
 .tutorial-preview, .tutorial-player {
   display: block;
@@ -222,10 +245,10 @@ h2 {
   place-items: center;
   width: 3.5rem;
   height: 2.5rem;
-  border: 1px solid #fff;
+  border: 2px solid var(--card-action);
   border-radius: .375rem;
-  background: #16232c;
-  color: #fff;
+  background: #091528;
+  color: var(--card-action);
 }
 .tutorial-play-icon::after {
   content: "";
@@ -236,8 +259,8 @@ h2 {
   clip-path: polygon(0 0, 100% 50%, 0 100%);
 }
 .tutorial-embed summary:is(:hover, :focus-visible) .tutorial-play-icon {
-  background: #fff;
-  color: var(--accent-hover);
+  background: var(--card-action);
+  color: #091528;
 }
 .tutorial-watch { position: relative; z-index: 2; }
 
@@ -274,10 +297,10 @@ html:has(.pdf-viewer:modal) { overflow: hidden; }
 .pdf-viewer-bar a {
   border-color: var(--line);
   background: var(--surface);
-  color: var(--accent-hover);
+  color: var(--link);
 }
 .pdf-viewer-bar a:hover { background: var(--page); }
-.pdf-viewer iframe { width: 100%; height: 100%; border: 0; }
+.pdf-viewer iframe { width: 100%; height: 100%; border: 0; background: var(--page); }
 
 @media (max-width: 34rem) {
   .hero { background-position: 51% 40%; }
@@ -287,7 +310,7 @@ html:has(.pdf-viewer:modal) { overflow: hidden; }
 }
 
 @media print {
-  :root, .hero { background: #fff; color: #111; }
+  :root, .hero { color-scheme: light; background: transparent; color: #111; }
   .hero-inner { min-block-size: 0; padding-block: .75rem; }
   main { padding-block: .5rem; }
   .catalog { display: block; }
@@ -297,7 +320,7 @@ html:has(.pdf-viewer:modal) { overflow: hidden; }
     color: #111;
     box-shadow: none;
   }
-  .sample-details :is(p, ul, a) { color: #111; }
+  .intro, .sample-details :is(p, ul, a) { color: #111; }
   .skip-link, .open-sample, .pdf-viewer[open], .tutorial-embed { display: none; }
   .tutorial-watch { display: inline; padding: 0; background: none; color: #111; }
 }
