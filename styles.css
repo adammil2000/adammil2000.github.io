@@ -57,7 +57,13 @@ a { color: var(--link); }
   margin: 0;
   font-size: calc(clamp(2.25rem, 4vw, 3.25rem) + .5rem);
   line-height: 1;
-  text-shadow: 0 1px 3px #000, 0 1px .5rem #000;
+  text-shadow:
+    -1px -1px 0 #000,
+    1px -1px 0 #000,
+    -1px 1px 0 #000,
+    1px 1px 0 #000,
+    0 2px 4px #000,
+    0 3px 12px #000;
 }
 .hero h1 span {
   display: block;
