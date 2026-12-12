@@ -114,7 +114,16 @@ a { color: var(--link); }
   column-gap: .5rem;
 }
 .process-steps li > span { text-align: center; }
-.process-steps li:not(:last-child) { padding-block-end: .875rem; }
+.process-steps li:not(:last-child)::after {
+  content: "";
+  grid-column: 1;
+  justify-self: center;
+  inline-size: .625rem;
+  block-size: .5rem;
+  margin-block: .1875rem;
+  background: var(--card-accent);
+  clip-path: polygon(38% 0, 62% 0, 62% 45%, 100% 45%, 50% 100%, 0 45%, 38% 45%);
+}
 main {
   padding-block: 1.25rem 4rem;
 }
