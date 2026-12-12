@@ -178,7 +178,7 @@ h2 {
     grid-template-columns: minmax(0, 1fr) clamp(15rem, 21vw, 18rem);
     align-items: start;
     column-gap: 1.5rem;
-    width: min(100% - 3rem, 88rem);
+    width: min(90%, 72rem);
     margin-inline: auto;
   }
   .work-layout > main {
