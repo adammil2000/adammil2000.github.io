@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Adam D. Miller's technical writing portfolio covering cloud infrastructure, FinOps, disaster recovery, and developer guides.">
   <title>Adam Miller Technical Writing Portfolio</title>
-  <link rel="stylesheet" href="styles.css?v=27">
+  <link rel="stylesheet" href="styles.css?v=28">
 </head>
 <body>
   <a class="skip-link" href="#work">Skip to writing samples</a>
@@ -36,73 +36,61 @@
       <h2 id="developer-heading">Developer tutorials and videos</h2>
       <div class="catalog">
         <article>
-          <p class="source">Google Cloud · Quickstart</p>
           <div class="sample-details">
             <h3 id="sample-slurm-a4">Create a self-managed Slurm cluster with an A4 VM</h3>
             <p>Use Cluster Toolkit to deploy a Slurm cluster for AI training and inference on an A4 VM with NVIDIA B200 GPUs.</p>
             <ul>
-              <li>Configure the deployment to use reserved A4 capacity and store Terraform state in Cloud Storage.</li>
-              <li>Provision the cluster from a YAML blueprint and connect to the Slurm login node.</li>
+              <li>Google Cloud · Quickstart</li>
             </ul>
           </div>
           <a class="open-sample" href="https://docs.cloud.google.com/cluster-toolkit/docs/quickstarts/create-a-slurm-cluster-with-a4" id="read-slurm-a4" aria-labelledby="read-slurm-a4 sample-slurm-a4">Read the docs</a>
         </article>
         <article>
-          <p class="source">Istio · Open-source tutorial</p>
           <div class="sample-details">
             <h3 id="sample-istio-microservices">Learn Microservices using Kubernetes and Istio</h3>
             <p>Take the Bookinfo sample from a local microservice to a running service mesh.</p>
             <ul>
-              <li>Containerize a service with Docker and deploy the application to Kubernetes.</li>
-              <li>Add Istio, deploy a new service version, configure an ingress gateway, and inspect logs.</li>
+              <li>Istio · Open-source tutorial</li>
             </ul>
           </div>
           <a class="open-sample" href="https://istio.io/v1.5/docs/examples/microservices-istio/" id="read-istio-microservices" aria-labelledby="read-istio-microservices sample-istio-microservices">Read the tutorial</a>
         </article>
         <article>
-          <p class="source">Istio · Open-source guides</p>
           <div class="sample-details">
             <h3>Install and upgrade Istio</h3>
-            <p>Two guides for setting up and maintaining an Istio control plane.</p>
+            <p>Two guides for setting up and maintaining an Istio control plane. See also <a href="https://istio.io/latest/docs/setup/upgrade/in-place/">Upgrade Istio using <code>istioctl</code></a>.</p>
             <ul>
-              <li>Operator Install covers installing Istio with the operator and verifying the deployment.</li>
-              <li><a href="https://istio.io/latest/docs/setup/upgrade/in-place/">Upgrade Istio using <code>istioctl</code></a> covers prerequisites and steps for upgrading or downgrading a mesh.</li>
+              <li>Istio · Open-source guides</li>
             </ul>
           </div>
           <a class="open-sample open-sample--button-only" href="https://istio.io/v1.3/docs/setup/install/operator/" aria-label="Read the docs for Operator Install">Read the docs</a>
         </article>
         <article>
-          <p class="source">Google Cloud · Deployment guide</p>
           <div class="sample-details">
             <h3 id="sample-mesh">Provision managed Cloud Service Mesh on GKE</h3>
             <p>Set up an Istio control plane managed by Google and verify it before moving workloads onto the mesh.</p>
             <ul>
-              <li>Prepare GKE clusters and provision the control plane through the fleet API.</li>
-              <li>Check for an active control plane, enable sidecar injection, and test the rollout.</li>
+              <li>Google Cloud · Deployment guide</li>
             </ul>
           </div>
           <a class="open-sample" href="https://docs.cloud.google.com/service-mesh/docs/onboarding/provision-control-plane" id="read-mesh" aria-labelledby="read-mesh sample-mesh">Read the docs</a>
         </article>
         <article>
-          <p class="source">Google Cloud · Operations guide</p>
           <div class="sample-details">
             <h3 id="sample-reliability">Apply Compute Engine reliability recommendations</h3>
             <p>Find risks affecting Compute Engine workloads and decide which changes to make first.</p>
             <ul>
-              <li>Find the same risks in Active Assist or query them through the Risk Insights API.</li>
-              <li>Review required IAM permissions, impact, and remediation steps before updating recommendation status.</li>
+              <li>Google Cloud · Operations guide</li>
             </ul>
           </div>
           <a class="open-sample" href="https://docs.cloud.google.com/compute/docs/view-and-apply-reliability-recommendations" id="read-reliability" aria-labelledby="read-reliability sample-reliability">Read the docs</a>
         </article>
         <article>
-          <p class="source">AWS · SDK guide</p>
           <div class="sample-details">
             <h3 id="sample-emr">Launch and manage Amazon EMR clusters</h3>
             <p>Use the Java SDK to turn a repeatable set of data-processing steps into an EMR cluster workflow.</p>
             <ul>
-              <li>Add a predefined Hive step and a custom Hadoop JAR to an existing cluster, then retrieve the step IDs.</li>
-              <li>Choose a regional endpoint and control whether the cluster stays alive when its last step finishes.</li>
+              <li>AWS · SDK guide</li>
             </ul>
           </div>
           <button class="open-sample" type="button" command="show-modal" commandfor="pdf-emr" id="read-emr" aria-labelledby="read-emr sample-emr" aria-haspopup="dialog">Read the PDF</button>
@@ -118,10 +106,12 @@
       </div>
       <div id="tutorials" class="catalog tutorial-catalog">
         <article>
-          <p class="source">AWS · Video tutorial</p>
           <div class="sample-details">
             <h3>Process Web Logs with AWS Data Pipeline, Amazon EMR, and Hive</h3>
             <p>Use a console template to set up a pipeline that processes web logs with Amazon EMR and Hive.</p>
+            <ul>
+              <li>AWS · Video tutorial</li>
+            </ul>
             <details class="tutorial-embed">
               <summary aria-label="Play Process Web Logs">
                 <img class="tutorial-preview" src="tutorial-web-logs.jpg?v=2" alt="" width="1280" height="720" loading="lazy">
@@ -133,10 +123,12 @@
           <a class="tutorial-watch" href="https://www.youtube.com/watch?v=rsh5F66wI9c" target="_blank" rel="noopener" aria-label="Watch Process Web Logs on YouTube">Watch on YouTube</a>
         </article>
         <article>
-          <p class="source">AWS · Video tutorial</p>
           <div class="sample-details">
             <h3>Basic Troubleshooting with AWS Data Pipeline</h3>
             <p>Trace a failed pipeline in the console by inspecting scheduled runs, attempts, and logs.</p>
+            <ul>
+              <li>AWS · Video tutorial</li>
+            </ul>
             <details class="tutorial-embed">
               <summary aria-label="Play Basic Troubleshooting">
                 <img class="tutorial-preview" src="tutorial-troubleshooting.jpg" alt="" width="1280" height="720" loading="lazy">
@@ -154,13 +146,11 @@
       <h2 id="recovery-heading">Disaster recovery</h2>
       <div class="catalog">
         <article>
-          <p class="source">Microsoft · Implementation guide</p>
           <div class="sample-details">
             <h3 id="sample-sharepoint">SharePoint Server disaster recovery in Azure</h3>
             <p>Build and rehearse a warm standby farm in Azure before an outage takes the primary SharePoint farm offline.</p>
             <ul>
-              <li>Connect the environments over a site-to-site VPN and replicate databases with SQL Server log shipping and DFS Replication.</li>
-              <li>Rehearse recovery in order, including restoring service applications and rebuilding search components.</li>
+              <li>Microsoft · Implementation guide</li>
             </ul>
           </div>
           <button class="open-sample" type="button" command="show-modal" commandfor="pdf-sharepoint" id="read-sharepoint" aria-labelledby="read-sharepoint sample-sharepoint" aria-haspopup="dialog">Read the PDF</button>
@@ -174,13 +164,11 @@
           </dialog>
         </article>
         <article>
-          <p class="source">Microsoft · Architecture poster</p>
           <div class="sample-details">
             <h3 id="sample-poster">Architecture poster: SharePoint disaster recovery</h3>
             <p>A single visual reference for what the production farm sends to Azure and what the recovery farm needs to come online.</p>
             <ul>
-              <li>Compare warm and cold standby topologies side by side.</li>
-              <li>Follow the transaction-log path and see which recovery steps cold standby adds.</li>
+              <li>Microsoft · Architecture poster</li>
             </ul>
           </div>
           <button class="open-sample" type="button" command="show-modal" commandfor="pdf-poster" id="read-poster" aria-labelledby="read-poster sample-poster" aria-haspopup="dialog">view the poster</button>
@@ -200,37 +188,31 @@
       <h2 id="finops-heading">FinOps</h2>
       <div class="catalog">
         <article>
-          <p class="source">Google Cloud · Feature overview</p>
           <div class="sample-details">
             <h3 id="sample-cost">AI-powered cost monitoring and optimization</h3>
             <p>Choose the right Cloud Billing tool when spend spikes, a forecast changes, or a team needs to find savings.</p>
             <ul>
-              <li>Investigate deviations in the Anomalies dashboard and forecast up to 12 months of spend.</li>
-              <li>Use Gemini to investigate AI costs and draft remediation emails. Find waste with FinOps Hub.</li>
+              <li>Google Cloud · Feature overview</li>
             </ul>
           </div>
           <a class="open-sample" href="https://docs.cloud.google.com/billing/docs/how-to/ai-powered-features" id="read-cost" aria-labelledby="read-cost sample-cost">Read the docs</a>
         </article>
         <article>
-          <p class="source">Google Cloud · Billing guide</p>
           <div class="sample-details">
             <h3 id="sample-discounts">Spend-based committed use discounts</h3>
             <p>Understand what an hourly spend commitment covers, how to purchase one, and how the discount shows up on the bill.</p>
             <ul>
-              <li>Check billing-account and regional scope, eligible usage, and the one- or three-year term.</li>
-              <li>Trace the transition from separate billing credits to discounts applied directly to eligible usage.</li>
+              <li>Google Cloud · Billing guide</li>
             </ul>
           </div>
           <a class="open-sample" href="https://docs.cloud.google.com/docs/cuds-multiprice" id="read-discounts" aria-labelledby="read-discounts sample-discounts">Read the docs</a>
         </article>
         <article>
-          <p class="source">Microsoft · Developer guide</p>
           <div class="sample-details">
             <h3 id="sample-commerce">Develop with Commerce Server Orders</h3>
             <p>Follow the .NET order object model from a customer's saved basket through checkout to a purchase order.</p>
             <ul>
-              <li>Use C# examples to retrieve a named basket or all baskets for a customer.</li>
-              <li>Add a credit card payment and see where it fits into the order model.</li>
+              <li>Microsoft · Developer guide</li>
             </ul>
           </div>
           <button class="open-sample" type="button" command="show-modal" commandfor="pdf-commerce" id="read-commerce" aria-labelledby="read-commerce sample-commerce" aria-haspopup="dialog">Read the PDF</button>
