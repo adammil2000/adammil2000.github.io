@@ -10,6 +10,8 @@
   --link: #a8c7e8;
   --card-action: #f7c500;
   --card-action-hover: #efdece;
+  --section-indent: 2rem;
+  --desktop-content-width: min(90%, 72rem);
   background: var(--page);
   color: var(--ink);
   font-family: system-ui, sans-serif;
@@ -80,11 +82,11 @@ a { color: var(--link); }
   grid-row: 3;
   align-self: end;
   margin: 0;
+  margin-inline-start: var(--section-indent);
   font-style: italic;
   line-height: 1.4;
 }
 .work-layout {
-  --section-indent: 1.5rem;
   --heading-outdent: .375rem;
   --heading-size: calc(clamp(1.5rem, 2.6vw, 2rem) - .125rem);
   --catalog-indent: clamp(.625rem, 1.65vw, 1.5rem);
@@ -129,8 +131,7 @@ main {
   padding-block: 1.25rem 4rem;
 }
 main > section {
-  position: relative;
-  inset-inline-start: calc(var(--section-indent) + var(--heading-outdent));
+  margin-inline-start: calc(var(--section-indent) + var(--heading-outdent));
 }
 section + section { margin-block-start: 2.75rem; }
 h2 {
@@ -164,27 +165,20 @@ h2 {
   .work-layout { --heading-outdent: .875rem; }
   .catalog { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
-@media screen and (width < 46rem) {
-  main > section { margin-inline-end: .875rem; }
-}
-@media screen and (46rem <= width < 64rem) {
-  .work-layout { --section-indent: 2rem; }
-  main > section { margin-inline-end: 2rem; }
+@media screen and (min-width: 46rem) {
+  :root { --section-indent: 2.5rem; }
 }
 @media screen and (min-width: 64rem) {
+  .hero-inner { width: var(--desktop-content-width); }
   .work-layout {
-    --section-indent: 2rem;
     display: grid;
     grid-template-columns: minmax(0, 1fr) clamp(15rem, 21vw, 18rem);
     align-items: start;
     column-gap: 1.5rem;
-    width: min(90%, 72rem);
+    width: var(--desktop-content-width);
     margin-inline: auto;
   }
-  .work-layout > main {
-    grid-area: 1 / 1;
-    padding-inline-end: calc(var(--section-indent) + var(--heading-outdent));
-  }
+  .work-layout > main { grid-area: 1 / 1; }
   .work-layout > .shell { width: 100%; }
   .writing-process { grid-area: 1 / 2; }
   .writing-process h2 {
@@ -195,7 +189,7 @@ h2 {
   .process-steps { margin-inline-start: 0; }
 }
 @media screen and (min-width: 88rem) {
-  .work-layout { --section-indent: 3rem; }
+  :root { --section-indent: 3.5rem; }
 }
 .catalog + .tutorial-catalog { margin-block-start: 1.25rem; }
 .catalog article {
@@ -435,10 +429,11 @@ html:has(.pdf-viewer:modal) { overflow: hidden; }
 }
 
 @media print {
+  :root { --section-indent: 0rem; }
   :root, .hero { color-scheme: light; background: transparent; color: #111; }
   .hero-inner { display: block; min-block-size: 0; padding-block: .75rem; text-shadow: none; }
   .intro { margin-block-start: .5rem; }
-  .work-layout { --section-indent: 0rem; --heading-outdent: 0rem; --catalog-indent: 0rem; }
+  .work-layout { --heading-outdent: 0rem; --catalog-indent: 0rem; }
   .process-steps { background: transparent; border-color: #111; color: #111; box-shadow: none; }
   .process-steps li:not(:last-child)::after { border-color: #111; }
   main { padding-block: .5rem; }
