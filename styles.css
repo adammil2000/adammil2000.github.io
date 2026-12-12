@@ -117,7 +117,15 @@ a { color: var(--link); }
   grid-template-columns: 1.5rem minmax(0, 1fr);
   column-gap: .5rem;
 }
-.process-steps li > span { text-align: center; }
+.process-steps li::before {
+  content: "";
+  justify-self: center;
+  inline-size: .5625rem;
+  block-size: .5625rem;
+  margin-block-start: calc((1lh - .5625rem) / 2);
+  border: 1px solid #fff;
+  border-radius: 50%;
+}
 .process-steps li:not(:last-child)::after {
   content: "";
   grid-column: 2;
@@ -437,6 +445,7 @@ html:has(.pdf-viewer:modal) { overflow: hidden; }
   .intro { margin-block-start: .5rem; }
   .work-layout { --heading-outdent: 0rem; --catalog-indent: 0rem; }
   .process-steps { background: transparent; border-color: #111; color: #111; box-shadow: none; }
+  .process-steps li::before { border-color: currentColor; }
   main { padding-block: .5rem; }
   .catalog { display: block; margin-inline-start: 0; }
   .catalog article { margin-block-end: .5rem; break-inside: avoid; }
