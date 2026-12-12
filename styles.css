@@ -10,6 +10,7 @@
   --link: #a8c7e8;
   --card-action: #f7c500;
   --card-action-hover: #efdece;
+  --card-label-size: .75rem;
   --section-indent: 2rem;
   --desktop-content-width: min(90%, 72rem);
   background: var(--page);
@@ -243,8 +244,9 @@ h2 {
   margin-block-end: calc(-1 * var(--sample-padding));
   margin-inline-start: calc(-1 * var(--sample-padding));
   padding: .25rem var(--sample-padding);
-  background: #39425c;
+  background: color-mix(in srgb, var(--card-accent) 25%, #132334);
   color: var(--ink);
+  font-size: var(--card-label-size);
   font-weight: 600;
 }
 
@@ -274,7 +276,7 @@ h2 {
   color: #000;
   cursor: pointer;
   box-shadow: inset 0 -3px #ad9c8c, 2px 3px #000;
-  font-size: .75rem;
+  font-size: var(--card-label-size);
   font-weight: 600;
   line-height: 1.1;
   text-transform: uppercase;
