@@ -125,7 +125,7 @@ a { color: var(--link); }
   block-size: .5rem;
   margin-block: .1875rem;
   background: var(--card-accent);
-  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  clip-path: polygon(evenodd, 0 0, 100% 0, 50% 100%, 0 0, 24% 15%, 76% 15%, 50% 70%, 24% 15%);
   transform: translateX(-30px);
 }
 main {
