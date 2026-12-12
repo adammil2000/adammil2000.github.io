@@ -96,6 +96,9 @@ a { color: var(--link); }
   margin-inline-start: var(--section-indent);
 }
 .process-steps {
+  --card-background: linear-gradient(155deg, #393447, #282538 62%);
+  --card-border: #655975;
+  --card-accent: #d8b9ec;
   list-style: none;
   margin: 0;
   margin-inline-start: calc(var(--section-indent) + var(--heading-outdent) + var(--catalog-indent));
@@ -138,13 +141,11 @@ h2 {
   line-height: 1.2;
 }
 
-.catalog, .process-steps {
+.catalog {
   --card-background: linear-gradient(155deg, #1c4649, #122e34 62%);
   --card-hover-background: linear-gradient(155deg, #225457, #173941 68%);
   --card-border: #44757b;
   --card-accent: #b5f691;
-}
-.catalog {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: 1rem clamp(1.25rem, 2.4vw, 2rem);
