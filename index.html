@@ -4,167 +4,96 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Adam D. Miller's technical writing portfolio covering cloud infrastructure, FinOps, disaster recovery, and developer guides.">
+  <meta property="og:image" content="https://adammil2000.github.io/portfolio-mountain.jpg">
   <title>Adam Miller Technical Writing Portfolio</title>
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png?v=3">
+  <link rel="stylesheet" href="styles.css?v=44">
 </head>
 <body>
   <a class="skip-link" href="#work">Skip to writing samples</a>
   <header class="hero">
-    <div class="hero-landscape" aria-hidden="true">
-      <span class="hero-cloud"></span>
-      <span class="hero-water"></span>
-      <span class="hero-windsurfer"></span>
-      <span class="hero-windsurfer hero-windsurfer--red"></span>
-      <span class="hero-beach"></span>
-      <span class="hero-beach hero-beach--left"></span>
-      <span class="hero-palm hero-palm--left"></span>
-      <span class="hero-palm hero-palm--distant"></span>
-      <span class="hero-palm hero-palm--small"></span>
-      <span class="hero-palm hero-palm--slender"></span>
-      <span class="hero-palm hero-palm--mid"></span>
-      <span class="hero-palm hero-palm--right"></span>
-    </div>
     <div class="shell hero-inner">
-      <h1><span class="hero-title-name">Adam Mille<span class="hero-title-r">r</span></span> <span class="hero-title-description"><span>Technical Writing</span> <span>Portfolio</span></span></h1>
+      <h1>
+        <span class="hero-name">
+          Adam Miller
+          <a class="hero-profile-link" href="https://www.linkedin.com/in/adammil2000/" aria-label="Adam Miller on LinkedIn">
+            <img width="26" height="22" alt="LinkedIn"
+              src="data:image/png;base64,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">
+          </a>
+        </span>
+        <span class="hero-subtitle">Technical Writing Portfolio</span>
+      </h1>
+      <p class="intro">I planned, wrote, and published the following content during my time at Google, Microsoft, and Amazon Web Services. Enjoy!</p>
     </div>
   </header>
 
+  <div class="work-layout">
   <main id="work" class="shell">
     <section id="developer" aria-labelledby="developer-heading">
-      <h2 id="developer-heading">Developer guides and talks</h2>
+      <h2 id="developer-heading">Developer tutorials and videos</h2>
       <div class="catalog">
         <article>
-          <p class="source">Istio · Open-source concepts</p>
           <div class="sample-details">
-            <h3 id="sample-istio">Istio traffic management</h3>
-            <p>Use YAML examples to understand how Istio decides where a request goes and how it handles failures on the way there.</p>
-            <ul>
-              <li>Use virtual services and destination rules to split traffic across versions for a canary rollout.</li>
-              <li>See how gateways, retries, circuit breakers, and fault injection fit into the mesh.</li>
-            </ul>
+            <h3 id="sample-slurm-a4">Create a self-managed Slurm cluster with an A4 VM</h3>
+            <p>This quickstart shows how to use Cluster Toolkit to deploy a Slurm cluster for AI training and inference on an A4 VM with NVIDIA B200 GPUs.</p>
+            <p class="sample-company">Google Cloud</p>
           </div>
-          <button class="open-sample" type="button" command="show-modal" commandfor="pdf-istio" id="read-istio" aria-labelledby="read-istio sample-istio" aria-haspopup="dialog">Read the PDF</button>
-          <dialog class="pdf-viewer" id="pdf-istio" aria-labelledby="pdf-istio-title" closedby="any">
-            <header class="pdf-viewer-bar">
-              <h4 id="pdf-istio-title">Istio traffic management</h4>
-              <a href="https://drive.google.com/file/d/1aY3eASMNjf6UGLn-ptLKPFgxBNtj08fK/view" target="_blank" rel="noopener">Open in Drive</a>
-              <button type="button" command="close" commandfor="pdf-istio" autofocus>Close</button>
-            </header>
-            <iframe src="https://drive.google.com/file/d/1aY3eASMNjf6UGLn-ptLKPFgxBNtj08fK/preview" title="Istio traffic management PDF" loading="lazy"></iframe>
-          </dialog>
+          <a class="open-sample" href="https://docs.cloud.google.com/cluster-toolkit/docs/quickstarts/create-a-slurm-cluster-with-a4" id="read-slurm-a4" aria-labelledby="read-slurm-a4 sample-slurm-a4">Read the docs</a>
         </article>
         <article>
-          <p class="source">Google Cloud · Quickstart</p>
-          <div class="sample-details">
-            <h3 id="sample-slurm">Deploy an HPC cluster with Slurm</h3>
-            <p>Go from an empty Google Cloud project to a working Slurm cluster. The quickstart follows the same path an engineer would take to set up the cluster and run a first job.</p>
-            <ul>
-              <li>Configure a YAML blueprint and deploy it with Cluster Toolkit.</li>
-              <li>Connect to the login node, run a test job with <code>srun</code>, and clean up the deployment.</li>
-            </ul>
-          </div>
-          <button class="open-sample" type="button" command="show-modal" commandfor="pdf-slurm" id="read-slurm" aria-labelledby="read-slurm sample-slurm" aria-haspopup="dialog">Read the PDF</button>
-          <dialog class="pdf-viewer" id="pdf-slurm" aria-labelledby="pdf-slurm-title" closedby="any">
-            <header class="pdf-viewer-bar">
-              <h4 id="pdf-slurm-title">Deploy an HPC cluster with Slurm</h4>
-              <a href="https://drive.google.com/file/d/1ZGZiXpMz_bbcRJLe5bdYEWes78eQCtEr/view" target="_blank" rel="noopener">Open in Drive</a>
-              <button type="button" command="close" commandfor="pdf-slurm" autofocus>Close</button>
-            </header>
-            <iframe src="https://drive.google.com/file/d/1ZGZiXpMz_bbcRJLe5bdYEWes78eQCtEr/preview" title="Deploy an HPC cluster with Slurm PDF" loading="lazy"></iframe>
-          </dialog>
-        </article>
-        <article>
-          <p class="source">Google Cloud · Deployment guide</p>
           <div class="sample-details">
             <h3 id="sample-mesh">Provision managed Cloud Service Mesh on GKE</h3>
-            <p>Set up an Istio control plane managed by Google and verify it before moving workloads onto the mesh.</p>
-            <ul>
-              <li>Prepare GKE clusters and provision the control plane through the fleet API.</li>
-              <li>Check for an active control plane, enable sidecar injection, and test the rollout.</li>
-            </ul>
+            <p>Use this deployment guide to set up an Istio control plane managed by Google and verify it before moving workloads onto the mesh.</p>
+            <p class="sample-company">Google Cloud</p>
           </div>
-          <button class="open-sample" type="button" command="show-modal" commandfor="pdf-mesh" id="read-mesh" aria-labelledby="read-mesh sample-mesh" aria-haspopup="dialog">Read the PDF</button>
-          <dialog class="pdf-viewer" id="pdf-mesh" aria-labelledby="pdf-mesh-title" closedby="any">
-            <header class="pdf-viewer-bar">
-              <h4 id="pdf-mesh-title">Provision managed Cloud Service Mesh on GKE</h4>
-              <a href="https://drive.google.com/file/d/1xenNvQ85KlB4iUEwJA_YwK-yyXscRHVn/view" target="_blank" rel="noopener">Open in Drive</a>
-              <button type="button" command="close" commandfor="pdf-mesh" autofocus>Close</button>
-            </header>
-            <iframe src="https://drive.google.com/file/d/1xenNvQ85KlB4iUEwJA_YwK-yyXscRHVn/preview" title="Provision managed Cloud Service Mesh on GKE PDF" loading="lazy"></iframe>
-          </dialog>
+          <a class="open-sample" href="https://docs.cloud.google.com/service-mesh/docs/onboarding/provision-control-plane" id="read-mesh" aria-labelledby="read-mesh sample-mesh">Read the docs</a>
         </article>
         <article>
-          <p class="source">Google Cloud · Operations guide</p>
           <div class="sample-details">
-            <h3 id="sample-reliability">Apply Compute Engine reliability recommendations</h3>
-            <p>Find risks affecting Compute Engine workloads and decide which changes to make first.</p>
-            <ul>
-              <li>Find the same risks in Active Assist or query them through the Risk Insights API.</li>
-              <li>Review required IAM permissions, impact, and remediation steps before updating recommendation status.</li>
-            </ul>
+            <h3 id="sample-istio-microservices">Learn Microservices using Kubernetes and Istio</h3>
+            <p>Follow this open-source tutorial to take the Bookinfo sample from a local microservice to a running service mesh.</p>
+            <p class="sample-company">Istio</p>
           </div>
-          <button class="open-sample" type="button" command="show-modal" commandfor="pdf-reliability" id="read-reliability" aria-labelledby="read-reliability sample-reliability" aria-haspopup="dialog">Read the PDF</button>
-          <dialog class="pdf-viewer" id="pdf-reliability" aria-labelledby="pdf-reliability-title" closedby="any">
-            <header class="pdf-viewer-bar">
-              <h4 id="pdf-reliability-title">Apply Compute Engine reliability recommendations</h4>
-              <a href="https://drive.google.com/file/d/1ZH-p4IdGMcvFHHsKnWDxwkm_ZkFApu28/view" target="_blank" rel="noopener">Open in Drive</a>
-              <button type="button" command="close" commandfor="pdf-reliability" autofocus>Close</button>
-            </header>
-            <iframe src="https://drive.google.com/file/d/1ZH-p4IdGMcvFHHsKnWDxwkm_ZkFApu28/preview" title="Apply Compute Engine reliability recommendations PDF" loading="lazy"></iframe>
-          </dialog>
+          <a class="open-sample" href="https://istio.io/v1.5/docs/examples/microservices-istio/" id="read-istio-microservices" aria-labelledby="read-istio-microservices sample-istio-microservices">Read the tutorial</a>
         </article>
         <article>
-          <p class="source">AWS · SDK guide</p>
           <div class="sample-details">
-            <h3 id="sample-emr">Launch and manage Amazon EMR clusters</h3>
-            <p>Use the Java SDK to turn a repeatable set of data-processing steps into an EMR cluster workflow.</p>
-            <ul>
-              <li>Add a predefined Hive step and a custom Hadoop JAR to an existing cluster, then retrieve the step IDs.</li>
-              <li>Choose a regional endpoint and control whether the cluster stays alive when its last step finishes.</li>
-            </ul>
+            <h3 id="sample-emr">Launch Amazon Elastic MapReduce clusters</h3>
+            <p>This SDK guide shows how to use Java to turn a repeatable set of data-processing steps into an EMR cluster workflow.</p>
+            <p class="sample-company">AWS</p>
           </div>
           <button class="open-sample" type="button" command="show-modal" commandfor="pdf-emr" id="read-emr" aria-labelledby="read-emr sample-emr" aria-haspopup="dialog">Read the PDF</button>
           <dialog class="pdf-viewer" id="pdf-emr" aria-labelledby="pdf-emr-title" closedby="any">
             <header class="pdf-viewer-bar">
-              <h4 id="pdf-emr-title">Launch and manage Amazon EMR clusters</h4>
+              <h4 id="pdf-emr-title">Launch Amazon Elastic MapReduce clusters</h4>
               <a href="https://drive.google.com/file/d/1z_2ZUy67G6kUhDXlwf615rUy_SyZzXgP/view" target="_blank" rel="noopener">Open in Drive</a>
               <button type="button" command="close" commandfor="pdf-emr" autofocus>Close</button>
             </header>
-            <iframe src="https://drive.google.com/file/d/1z_2ZUy67G6kUhDXlwf615rUy_SyZzXgP/preview" title="Launch and manage Amazon EMR clusters PDF" loading="lazy"></iframe>
+            <iframe src="https://drive.google.com/file/d/1z_2ZUy67G6kUhDXlwf615rUy_SyZzXgP/preview" title="Launch Amazon Elastic MapReduce clusters PDF" loading="lazy"></iframe>
           </dialog>
         </article>
         <article>
-          <p class="source">Austin robotics club · Talk</p>
           <div class="sample-details">
-            <h3 id="sample-kinect">Use the Kinect SDK for robot vision</h3>
-            <p>A robotics talk on how the original Kinect sensor measures distance and how robots can use depth data to detect obstacles.</p>
-            <ul>
-              <li>See how a projected infrared dot pattern yields a 3D depth map.</li>
-              <li>Initialize a connected sensor and enable its color, depth, and skeleton streams.</li>
-            </ul>
+            <h3>Install and upgrade Istio</h3>
+            <p>These two open-source guides cover setting up and maintaining an Istio control plane. See also <a href="https://istio.io/latest/docs/setup/upgrade/in-place/">Upgrade Istio using <code>istioctl</code></a>.</p>
+            <p class="sample-company">Istio</p>
           </div>
-          <button class="open-sample" type="button" command="show-modal" commandfor="pdf-kinect" id="read-kinect" aria-labelledby="read-kinect sample-kinect" aria-haspopup="dialog">Read the PDF</button>
-          <dialog class="pdf-viewer" id="pdf-kinect" aria-labelledby="pdf-kinect-title" closedby="any">
-            <header class="pdf-viewer-bar">
-              <h4 id="pdf-kinect-title">Use the Kinect SDK for robot vision</h4>
-              <a href="https://drive.google.com/file/d/1wtNoRyg19yWuxDM4rpJvdd4VFDOpr_T8/view" target="_blank" rel="noopener">Open in Drive</a>
-              <button type="button" command="close" commandfor="pdf-kinect" autofocus>Close</button>
-            </header>
-            <iframe src="https://drive.google.com/file/d/1wtNoRyg19yWuxDM4rpJvdd4VFDOpr_T8/preview" title="Use the Kinect SDK for robot vision PDF" loading="lazy"></iframe>
-          </dialog>
+          <a class="open-sample" href="https://istio.io/v1.3/docs/setup/install/operator/" aria-label="Read the docs for Operator Install">Read the docs</a>
+        </article>
+        <article>
+          <div class="sample-details">
+            <h3 id="sample-reliability">Apply Compute Engine reliability recommendations</h3>
+            <p>This operations guide explains how to find risks affecting Compute Engine workloads and decide which changes to make first.</p>
+            <p class="sample-company">Google Cloud</p>
+          </div>
+          <a class="open-sample" href="https://docs.cloud.google.com/compute/docs/view-and-apply-reliability-recommendations" id="read-reliability" aria-labelledby="read-reliability sample-reliability">Read the docs</a>
         </article>
       </div>
-    </section>
-
-    <section id="tutorials" aria-labelledby="tutorials-heading">
-      <h2 id="tutorials-heading">Video Tutorials</h2>
-      <div class="catalog tutorial-catalog">
+      <div id="tutorials" class="catalog tutorial-catalog">
         <article>
-          <p class="source">AWS · Video tutorial</p>
           <div class="sample-details">
             <h3>Process Web Logs with AWS Data Pipeline, Amazon EMR, and Hive</h3>
-            <p>Use a console template to set up a pipeline that processes web logs with Amazon EMR and Hive.</p>
+            <p>This video tutorial shows how to use a console template to set up a pipeline that processes web logs with Amazon EMR and Hive.</p>
             <details class="tutorial-embed">
               <summary aria-label="Play Process Web Logs">
                 <img class="tutorial-preview" src="tutorial-web-logs.jpg?v=2" alt="" width="1280" height="720" loading="lazy">
@@ -172,14 +101,14 @@
               </summary>
               <iframe class="tutorial-player" src="https://www.youtube-nocookie.com/embed/rsh5F66wI9c?autoplay=1" title="Process Web Logs with AWS Data Pipeline, Amazon EMR, and Hive" width="560" height="315" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
             </details>
+            <p class="sample-company">AWS</p>
           </div>
           <a class="tutorial-watch" href="https://www.youtube.com/watch?v=rsh5F66wI9c" target="_blank" rel="noopener" aria-label="Watch Process Web Logs on YouTube">Watch on YouTube</a>
         </article>
         <article>
-          <p class="source">AWS · Video tutorial</p>
           <div class="sample-details">
             <h3>Basic Troubleshooting with AWS Data Pipeline</h3>
-            <p>Trace a failed pipeline in the console by inspecting scheduled runs, attempts, and logs.</p>
+            <p>In this video tutorial, trace a failed pipeline in the console by inspecting scheduled runs, attempts, and logs.</p>
             <details class="tutorial-embed">
               <summary aria-label="Play Basic Troubleshooting">
                 <img class="tutorial-preview" src="tutorial-troubleshooting.jpg" alt="" width="1280" height="720" loading="lazy">
@@ -187,6 +116,7 @@
               </summary>
               <iframe class="tutorial-player" src="https://www.youtube-nocookie.com/embed/0qAoKh3ghLI?autoplay=1" title="Basic Troubleshooting with AWS Data Pipeline" width="560" height="315" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
             </details>
+            <p class="sample-company">AWS</p>
           </div>
           <a class="tutorial-watch" href="https://www.youtube.com/watch?v=0qAoKh3ghLI" target="_blank" rel="noopener" aria-label="Watch Basic Troubleshooting on YouTube">Watch on YouTube</a>
         </article>
@@ -197,14 +127,10 @@
       <h2 id="recovery-heading">Disaster recovery</h2>
       <div class="catalog">
         <article>
-          <p class="source">Microsoft · Implementation guide</p>
           <div class="sample-details">
             <h3 id="sample-sharepoint">SharePoint Server disaster recovery in Azure</h3>
-            <p>Build and rehearse a warm standby farm in Azure before an outage takes the primary SharePoint farm offline.</p>
-            <ul>
-              <li>Connect the environments over a site-to-site VPN and replicate databases with SQL Server log shipping and DFS Replication.</li>
-              <li>Rehearse recovery in order, including restoring service applications and rebuilding search components.</li>
-            </ul>
+            <p>Follow this implementation guide to build and rehearse a warm standby farm in Azure before an outage takes the primary SharePoint farm offline.</p>
+            <p class="sample-company">Microsoft</p>
           </div>
           <button class="open-sample" type="button" command="show-modal" commandfor="pdf-sharepoint" id="read-sharepoint" aria-labelledby="read-sharepoint sample-sharepoint" aria-haspopup="dialog">Read the PDF</button>
           <dialog class="pdf-viewer" id="pdf-sharepoint" aria-labelledby="pdf-sharepoint-title" closedby="any">
@@ -217,23 +143,20 @@
           </dialog>
         </article>
         <article>
-          <p class="source">Microsoft · Architecture poster</p>
           <div class="sample-details">
-            <h3 id="sample-poster">SharePoint disaster recovery architecture</h3>
-            <p>A single visual reference for what the production farm sends to Azure and what the recovery farm needs to come online.</p>
-            <ul>
-              <li>Compare warm and cold standby topologies side by side.</li>
-              <li>Follow the transaction-log path and see which recovery steps cold standby adds.</li>
-            </ul>
+            <h3 id="sample-poster">Architecture poster: SharePoint disaster recovery</h3>
+            <p>This architecture poster shows what the production farm sends to Azure and what the recovery farm needs to come online.</p>
+            <p class="sample-company">Microsoft</p>
           </div>
-          <button class="open-sample" type="button" command="show-modal" commandfor="pdf-poster" id="read-poster" aria-labelledby="read-poster sample-poster" aria-haspopup="dialog">Read the PDF</button>
+          <button class="open-sample" type="button" command="show-modal" commandfor="pdf-poster" id="read-poster" aria-labelledby="read-poster sample-poster" aria-haspopup="dialog">view the poster</button>
           <dialog class="pdf-viewer" id="pdf-poster" aria-labelledby="pdf-poster-title" closedby="any">
             <header class="pdf-viewer-bar">
-              <h4 id="pdf-poster-title">SharePoint disaster recovery architecture</h4>
+              <h4 id="pdf-poster-title">Architecture poster: SharePoint disaster recovery</h4>
+              <small>In Firefox, pinch or use Ctrl + scroll to zoom.</small>
               <a href="https://drive.google.com/file/d/1J53WcxnrVNlT3nZ89n0GCnhnrGRs2h-F/view" target="_blank" rel="noopener">Open in Drive</a>
               <button type="button" command="close" commandfor="pdf-poster" autofocus>Close</button>
             </header>
-            <iframe src="https://drive.google.com/file/d/1J53WcxnrVNlT3nZ89n0GCnhnrGRs2h-F/preview" title="SharePoint disaster recovery architecture PDF" loading="lazy"></iframe>
+            <iframe src="samples/sharepoint-disaster-recovery-poster.pdf#zoom=page-fit" title="Architecture poster: SharePoint disaster recovery PDF" loading="lazy"></iframe>
           </dialog>
         </article>
       </div>
@@ -243,54 +166,26 @@
       <h2 id="finops-heading">FinOps</h2>
       <div class="catalog">
         <article>
-          <p class="source">Google Cloud · Feature overview</p>
           <div class="sample-details">
             <h3 id="sample-cost">AI-powered cost monitoring and optimization</h3>
-            <p>Choose the right Cloud Billing tool when spend spikes, a forecast changes, or a team needs to find savings.</p>
-            <ul>
-              <li>Investigate deviations in the Anomalies dashboard and forecast up to 12 months of spend.</li>
-              <li>Use Gemini to investigate AI costs and draft remediation emails. Find waste with FinOps Hub.</li>
-            </ul>
+            <p>This feature overview helps you choose a Cloud Billing tool when spending spikes, a forecast changes, or a team needs to find savings.</p>
+            <p class="sample-company">Google Cloud</p>
           </div>
-          <button class="open-sample" type="button" command="show-modal" commandfor="pdf-cost" id="read-cost" aria-labelledby="read-cost sample-cost" aria-haspopup="dialog">Read the PDF</button>
-          <dialog class="pdf-viewer" id="pdf-cost" aria-labelledby="pdf-cost-title" closedby="any">
-            <header class="pdf-viewer-bar">
-              <h4 id="pdf-cost-title">AI-powered cost monitoring and optimization</h4>
-              <a href="https://drive.google.com/file/d/1QGprujy_68WD4dHrp-6Akhn-UTDH1KHP/view" target="_blank" rel="noopener">Open in Drive</a>
-              <button type="button" command="close" commandfor="pdf-cost" autofocus>Close</button>
-            </header>
-            <iframe src="https://drive.google.com/file/d/1QGprujy_68WD4dHrp-6Akhn-UTDH1KHP/preview" title="AI-powered cost monitoring and optimization PDF" loading="lazy"></iframe>
-          </dialog>
+          <a class="open-sample" href="https://docs.cloud.google.com/billing/docs/how-to/ai-powered-features" id="read-cost" aria-labelledby="read-cost sample-cost">Read the docs</a>
         </article>
         <article>
-          <p class="source">Google Cloud · Billing guide</p>
           <div class="sample-details">
             <h3 id="sample-discounts">Spend-based committed use discounts</h3>
-            <p>Understand what an hourly spend commitment covers, how to purchase one, and how the discount shows up on the bill.</p>
-            <ul>
-              <li>Check billing-account and regional scope, eligible usage, and the one- or three-year term.</li>
-              <li>Trace the transition from separate billing credits to discounts applied directly to eligible usage.</li>
-            </ul>
+            <p>This billing guide explains what an hourly spend commitment covers, how to purchase one, and how the discount shows up on the bill.</p>
+            <p class="sample-company">Google Cloud</p>
           </div>
-          <button class="open-sample" type="button" command="show-modal" commandfor="pdf-discounts" id="read-discounts" aria-labelledby="read-discounts sample-discounts" aria-haspopup="dialog">Read the PDF</button>
-          <dialog class="pdf-viewer" id="pdf-discounts" aria-labelledby="pdf-discounts-title" closedby="any">
-            <header class="pdf-viewer-bar">
-              <h4 id="pdf-discounts-title">Spend-based committed use discounts</h4>
-              <a href="https://drive.google.com/file/d/1taygdZLz00_PGSuuUEDM4_74D_iJoAl8/view" target="_blank" rel="noopener">Open in Drive</a>
-              <button type="button" command="close" commandfor="pdf-discounts" autofocus>Close</button>
-            </header>
-            <iframe src="https://drive.google.com/file/d/1taygdZLz00_PGSuuUEDM4_74D_iJoAl8/preview" title="Spend-based committed use discounts PDF" loading="lazy"></iframe>
-          </dialog>
+          <a class="open-sample" href="https://docs.cloud.google.com/docs/cuds-multiprice" id="read-discounts" aria-labelledby="read-discounts sample-discounts">Read the docs</a>
         </article>
         <article>
-          <p class="source">Microsoft · Developer guide</p>
           <div class="sample-details">
             <h3 id="sample-commerce">Develop with Commerce Server Orders</h3>
-            <p>Follow the .NET order object model from a customer's saved basket through checkout to a purchase order.</p>
-            <ul>
-              <li>Use C# examples to retrieve a named basket or all baskets for a customer.</li>
-              <li>Add a credit card payment and see where it fits into the order model.</li>
-            </ul>
+            <p>This developer guide follows the .NET order object model from a customer's saved basket through checkout to a purchase order.</p>
+            <p class="sample-company">Microsoft</p>
           </div>
           <button class="open-sample" type="button" command="show-modal" commandfor="pdf-commerce" id="read-commerce" aria-labelledby="read-commerce sample-commerce" aria-haspopup="dialog">Read the PDF</button>
           <dialog class="pdf-viewer" id="pdf-commerce" aria-labelledby="pdf-commerce-title" closedby="any">
@@ -305,5 +200,21 @@
       </div>
     </section>
   </main>
+    <aside class="shell writing-process" aria-labelledby="writing-process-heading">
+      <h2 id="writing-process-heading">My writing process</h2>
+      <ol class="process-steps" role="list">
+        <li>Schedule kick-off meeting with stakeholders.</li>
+        <li>Read the product's technical specifications.</li>
+        <li>Collaborate with subject matter experts.</li>
+        <li>Define audience, CUJs, and scope the doc plan.</li>
+        <li>Test the beta product hands-on.</li>
+        <li>Draft, get technical review, and revise.</li>
+        <li>Verify prerequisites, steps, and expected results.</li>
+        <li>Get sign-off and publish.</li>
+        <li>Wire up content telemetry.</li>
+        <li>Prioritize updates using customer feedback.</li>
+      </ol>
+    </aside>
+  </div>
 </body>
 </html>
