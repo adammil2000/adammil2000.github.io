@@ -185,7 +185,7 @@ h2 {
     font-size: min(var(--heading-size), 1.5rem);
     line-height: calc(var(--heading-size) * 1.2);
   }
-  .process-steps { margin-inline-start: 0; }
+  .process-steps { margin-inline: 0 40px; }
 }
 @media screen and (min-width: 88rem) {
   :root { --section-indent: 3.5rem; }
